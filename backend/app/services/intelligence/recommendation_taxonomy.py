@@ -229,8 +229,16 @@ def normalize_category_and_subcategory(
     subcategory: Optional[str] = None,
 ) -> Tuple[str, str]:
     """Maps neural classifier labels, wardrobe labels, or user terms into canonical categories."""
+    from backend.app.services.garments.intelligence.indian_fashion_taxonomy import indian_fashion_taxonomy
+
     sub_clean = (subcategory or "").strip().lower().replace(" ", "_")
     cat_clean = (category or "").strip().lower().replace(" ", "_")
+
+    ind_hit = indian_fashion_taxonomy.lookup_subcategory(sub_clean or cat_clean)
+    if ind_hit:
+        return "traditional", ind_hit[1]
+    if cat_clean in indian_fashion_taxonomy.macro_families:
+        return "traditional", (sub_clean or cat_clean)
 
     if sub_clean in _SUBCATEGORY_ALIASES:
         inferred_cat, norm_sub = _SUBCATEGORY_ALIASES[sub_clean]

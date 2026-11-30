@@ -69,8 +69,14 @@ class ReconstructionEngineRegistry:
         if cat in ["footwear", "shoes", "sneakers"] or subcat in ["sneakers", "running_shoes", "boots", "shoes", "formal_shoes", "sandals"]:
             return self.footwear_engine
 
-        # 2. Traditional & Cultural Wear
-        if cat in ["traditional", "ethnic_wear", "cultural_wear"] or subcat in ["kurta", "sherwani", "saree", "lehenga", "salwar_suit"]:
+        # 2. Traditional, Cultural & Indian Regional / Fusion Wear
+        from backend.app.services.garments.intelligence.indian_fashion_taxonomy import indian_fashion_taxonomy
+
+        if (
+            cat in ["traditional", "ethnic_wear", "cultural_wear", *indian_fashion_taxonomy.macro_families.keys()]
+            or subcat in ["kurta", "sherwani", "saree", "lehenga", "salwar_suit"]
+            or indian_fashion_taxonomy.lookup_subcategory(subcat) is not None
+        ):
             return self.traditional_engine
 
         # 3. Bottoms

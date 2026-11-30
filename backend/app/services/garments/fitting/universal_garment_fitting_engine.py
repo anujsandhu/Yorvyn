@@ -102,10 +102,10 @@ class UniversalGarmentFittingEngine:
             avatar_env=avatar_env,
         )
 
-        # Update elliptical collision hulls & head/neck proxies to match avatar body profile
+        # Update elliptical collision hulls & head/neck proxies to match avatar body profile & measurements
         scale_f = measurements.height_cm / 175.0
         bones = {spec[0]: np.array(spec[3], dtype=np.float32) * scale_f for spec in ARA_SKELETON_SPECS}
-        self.collision_engine.update_hulls_from_avatar(bones, scale_factor=scale_f)
+        self.collision_engine.update_hulls_from_avatar(bones, scale_factor=scale_f, measurements=measurements)
 
         cat_l = (category or "tops").lower()
         sub_l = (subcategory or "").lower()
@@ -328,7 +328,7 @@ class UniversalGarmentFittingEngine:
             anchors["ankle_left"] = [0.098, y_min, 0.0]
             anchors["ankle_right"] = [-0.098, y_min, 0.0]
 
-            s_z_bot = min(1.06, s_hip)
+            s_z_bot = min(1.16, s_hip)
             for i in range(len(positions)):
                 y = positions[i, 1]
                 if y > 0.85:
@@ -336,9 +336,9 @@ class UniversalGarmentFittingEngine:
                     scale_x = (1.0 - t_p) * s_hip + t_p * s_waist
                 else:
                     t_leg = float(np.clip((y - 0.10) / 0.75, 0.0, 1.0))
-                    scale_x = (1.0 - t_leg) * 1.0 + t_leg * min(1.08, s_hip)
+                    scale_x = (1.0 - t_leg) * 1.0 + t_leg * min(1.16, s_hip)
 
-                morphed[i, 0] = positions[i, 0] * min(1.10, scale_x)
+                morphed[i, 0] = positions[i, 0] * min(1.16, scale_x)
                 morphed[i, 2] = positions[i, 2] * s_z_bot
                 morphed[i, 1] = positions[i, 1] * s_height
 
@@ -365,7 +365,14 @@ class UniversalGarmentFittingEngine:
                 morphed[i, 2] = positions[i, 2] * scale_z
                 morphed[i, 1] = positions[i, 1] * s_height
 
-        elif "traditional" in cat_l or "kurta" in sub_l or "sherwani" in sub_l:
+        elif (
+            "traditional" in cat_l
+            or any(k in sub_l for k in (
+                "kurta", "kurti", "sherwani", "saree", "sari", "lehenga", "ghagra", "chaniya",
+                "dhoti", "veshti", "mundu", "lungi", "pancha", "salwar", "patiala", "anarkali",
+                "mekhela", "pheran", "goncha", "nehru", "bandhgala", "achkan", "sharara", "gharara"
+            ))
+        ):
             anchors["mandarin_collar"] = [0.0, y_max, chest_z_ctr]
             anchors["side_slit_left"] = [0.22 * min(1.10, s_hip), 0.78 * s_height, 0.02]
             anchors["side_slit_right"] = [-0.22 * min(1.10, s_hip), 0.78 * s_height, 0.02]
@@ -374,9 +381,9 @@ class UniversalGarmentFittingEngine:
             for i in range(len(positions)):
                 y = positions[i, 1]
                 t_k = float(np.clip((y - 0.60) / 0.75, 0.0, 1.0))
-                scale_x = min(1.10, (1.0 - t_k) * s_hip + t_k * s_chest)
+                scale_x = min(1.12, (1.0 - t_k) * s_hip + t_k * s_chest)
                 morphed[i, 0] = positions[i, 0] * scale_x
-                morphed[i, 2] = positions[i, 2] * min(1.02, scale_x)
+                morphed[i, 2] = positions[i, 2] * min(1.06, scale_x)
                 morphed[i, 1] = positions[i, 1] * s_height
 
         elif "footwear" in cat_l or any(k in sub_l for k in ("sneaker", "boot", "shoe", "sandal")):

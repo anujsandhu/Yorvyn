@@ -1,0 +1,253 @@
+{
+  "taxonomy_version": "18.0.0-indian-fashion",
+  "cultural_pluralism_policy": {
+    "non_essentialism": true,
+    "statement": "Indian fashion spans overlapping regional, handloom, sartorial, and contemporary traditions. Regional or textile associations indicate heritage or stylistic lineage and never imply a fixed identity for any community, religion, or region."
+  },
+  "macro_families": {
+    "sarees_and_draped": {
+      "display_name": "Sarees & Draped Garments",
+      "canonical_category": "traditional",
+      "default_3d_archetype": "draped_saree",
+      "default_construction": "unstitched_draped_with_fitted_blouse",
+      "components": ["pallu", "pleats", "border", "body", "blouse", "petticoat_underskirt"],
+      "subcategories": {
+        "banarasi_saree": {"display_name": "Banarasi Saree", "regions": ["North India", "Uttar Pradesh (Varanasi heritage)"], "weave": "banarasi_brocade", "decorations": ["zari", "zardozi"], "drapes": ["nivi", "seedha_pallu"], "stitching": "unstitched_draped"},
+        "kanjivaram_saree": {"display_name": "Kanjivaram / Kanchipuram Saree", "regions": ["South India", "Tamil Nadu"], "weave": "korvai_temple_border", "decorations": ["zari"], "drapes": ["nivi", "madisar"], "stitching": "unstitched_draped"},
+        "chanderi_saree": {"display_name": "Chanderi Saree", "regions": ["Central India", "Madhya Pradesh"], "weave": "chanderi_sheer_weave", "decorations": ["zari"], "drapes": ["nivi"], "stitching": "unstitched_draped"},
+        "maheshwari_saree": {"display_name": "Maheshwari Saree", "regions": ["Central India", "Madhya Pradesh"], "weave": "maheshwari_reversible_border", "decorations": ["zari"], "drapes": ["nivi"], "stitching": "unstitched_draped"},
+        "paithani_saree": {"display_name": "Paithani Saree", "regions": ["West India", "Maharashtra"], "weave": "tapestry_oblique_square_weave", "decorations": ["zari"], "drapes": ["nivi", "nauvari"], "stitching": "unstitched_draped"},
+        "bandhani_saree": {"display_name": "Bandhani Saree", "regions": ["West India", "Gujarat", "Rajasthan"], "pattern": "bandhani", "decorations": ["gota_patti"], "drapes": ["seedha_pallu", "nivi"], "stitching": "unstitched_draped"},
+        "patola_saree": {"display_name": "Patola Saree", "regions": ["West India", "Gujarat"], "weave": "patola_double_ikat", "decorations": ["zari"], "drapes": ["seedha_pallu", "nivi"], "stitching": "unstitched_draped"},
+        "sambalpuri_saree": {"display_name": "Sambalpuri Saree", "regions": ["East India", "Odisha"], "weave": "ikat_weaving", "drapes": ["nivi"], "stitching": "unstitched_draped"},
+        "bomkai_saree": {"display_name": "Bomkai Saree", "regions": ["East India", "Odisha"], "weave": "extra_weft_temple_weave", "drapes": ["nivi"], "stitching": "unstitched_draped"},
+        "tant_saree": {"display_name": "Bengali Tant Saree", "regions": ["East India", "West Bengal"], "weave": "crisp_plain_handloom", "drapes": ["athpourey", "nivi"], "stitching": "unstitched_draped"},
+        "garad_saree": {"display_name": "Bengali Garad Saree", "regions": ["East India", "West Bengal"], "weave": "unbleached_plain_silk_red_border", "drapes": ["athpourey", "nivi"], "stitching": "unstitched_draped"},
+        "jamdani_saree": {"display_name": "Jamdani Saree", "regions": ["East India", "West Bengal", "Bengal handloom tradition"], "weave": "jamdani_weaving", "drapes": ["athpourey", "nivi"], "stitching": "unstitched_draped"},
+        "baluchari_saree": {"display_name": "Baluchari Saree", "regions": ["East India", "West Bengal"], "weave": "jacquard_mythological_pallu", "drapes": ["athpourey", "nivi"], "stitching": "unstitched_draped"},
+        "kasavu_saree": {"display_name": "Kerala Kasavu Saree", "regions": ["South India", "Kerala"], "weave": "plain_handloom_zari_border", "decorations": ["zari"], "drapes": ["nivi"], "stitching": "unstitched_draped"},
+        "muga_silk_saree": {"display_name": "Assam Muga Silk Saree", "regions": ["Northeast India", "Assam"], "weave": "handloom_golden_silk", "drapes": ["nivi", "mekhela_chador"], "stitching": "unstitched_draped"},
+        "mekhela_chador": {"display_name": "Assam Mekhela Chador", "regions": ["Northeast India", "Assam"], "weave": "assamese_motif_extra_weft", "drapes": ["two_piece_mekhela_chador"], "stitching": "two_piece_stitched_and_draped"},
+        "nauvari_saree": {"display_name": "Nauvari Saree", "regions": ["West India", "Maharashtra"], "weave": "handloom_or_paithani", "drapes": ["bifurcated_nauvari_kuchcha"], "stitching": "unstitched_bifurcated_draped"},
+        "kerala_settu_mundu": {"display_name": "Kerala Settu Mundu (Mundum Neriyathum)", "regions": ["South India", "Kerala"], "weave": "kasavu_handloom", "decorations": ["zari"], "drapes": ["two_piece_mundu_neriyathu"], "stitching": "two_piece_unstitched_draped"},
+        "leheriya_saree": {"display_name": "Leheriya Saree", "regions": ["West India", "Rajasthan"], "pattern": "leheriya", "decorations": ["gota_patti"], "drapes": ["nivi", "seedha_pallu"], "stitching": "unstitched_draped"},
+        "kota_doria_saree": {"display_name": "Kota Doria Saree", "regions": ["West India", "Rajasthan"], "weave": "khat_open_checkered_weave", "drapes": ["nivi"], "stitching": "unstitched_draped"},
+        "tussar_silk_saree": {"display_name": "Tussar Silk Saree", "regions": ["East India", "Central India"], "weave": "slub_wild_silk_weave", "decorations": ["kantha"], "pattern": "block_printing", "drapes": ["nivi"], "stitching": "unstitched_draped"},
+        "ikat_saree": {"display_name": "Ikat Saree", "regions": ["East India", "South India", "West India"], "weave": "ikat_weaving", "drapes": ["nivi"], "stitching": "unstitched_draped"},
+        "pochampally_saree": {"display_name": "Pochampally Ikat Saree", "regions": ["South India", "Telangana", "Andhra Pradesh"], "weave": "ikat_weaving", "drapes": ["nivi"], "stitching": "unstitched_draped"},
+        "gadwal_saree": {"display_name": "Gadwal Saree", "regions": ["South India", "Telangana"], "weave": "kuttu_cotton_silk_interlock", "decorations": ["zari"], "drapes": ["nivi"], "stitching": "unstitched_draped"},
+        "mangalagiri_saree": {"display_name": "Mangalagiri Saree", "regions": ["South India", "Andhra Pradesh"], "weave": "nizam_border_handloom", "drapes": ["nivi"], "stitching": "unstitched_draped"},
+        "ilkal_saree": {"display_name": "Ilkal Saree", "regions": ["South India", "Karnataka"], "weave": "tope_teni_kasuti_border", "decorations": ["kasuti"], "drapes": ["nivi", "kodagu"], "stitching": "unstitched_draped"},
+        "mysore_silk_saree": {"display_name": "Mysore Silk Saree", "regions": ["South India", "Karnataka"], "weave": "crepe_filament_zari_weave", "decorations": ["zari"], "drapes": ["nivi"], "stitching": "unstitched_draped"},
+        "phulkari_draped_ensemble": {"display_name": "Phulkari-Inspired Draped Ensemble", "regions": ["North India", "Punjab heritage"], "decorations": ["phulkari"], "drapes": ["dupatta_over_shoulder", "seedha_pallu"], "stitching": "layered_stitched_and_draped"},
+        "saree": {"display_name": "Classic Saree Ensemble", "regions": ["Pan-Indian"], "drapes": ["nivi"], "stitching": "unstitched_draped"}
+      }
+    },
+    "salwar_and_punjabi": {
+      "display_name": "Salwar & Punjabi Suits",
+      "canonical_category": "traditional",
+      "default_3d_archetype": "salwar_suit",
+      "default_construction": "multi_piece_stitched_layered",
+      "components": ["kameez", "kurta", "salwar", "patiala_pleats", "dupatta", "churidar", "palazzo", "neckline", "sleeve", "hemline", "embroidery_zone"],
+      "subcategories": {
+        "punjabi_salwar_suit": {"display_name": "Punjabi Salwar Suit", "regions": ["North India", "Punjab heritage", "Pan-Indian"], "stitching": "stitched_layered", "components": ["kameez", "salwar", "dupatta"]},
+        "patiala_suit": {"display_name": "Patiala Suit", "regions": ["North India", "Punjab"], "stitching": "stitched_pleated_layered", "components": ["kameez", "patiala_salwar", "patiala_pleats", "dupatta"]},
+        "patiala_salwar": {"display_name": "Patiala Salwar", "regions": ["North India", "Punjab"], "stitching": "stitched_pleated", "default_3d_archetype": "patiala_salwar", "components": ["waistband", "patiala_pleats", "ankle_cuff"]},
+        "straight_salwar": {"display_name": "Straight Salwar", "regions": ["Pan-Indian"], "stitching": "stitched_pleated", "default_3d_archetype": "salwar_lower"},
+        "churidar": {"display_name": "Churidar", "regions": ["North India", "Pan-Indian"], "stitching": "stitched_bias_cut_ruched", "default_3d_archetype": "churidar_lower"},
+        "anarkali_suit": {"display_name": "Anarkali Suit", "regions": ["North India", "Pan-Indian"], "stitching": "stitched_kalidar_flared", "default_3d_archetype": "anarkali_flared"},
+        "pakistani_salwar_suit": {"display_name": "Pakistani-Style Salwar Suit", "regions": ["North India", "South Asian"], "stitching": "stitched_long_straight_tunic", "decorations": ["resham_embroidery", "chikankari"]},
+        "punjabi_phulkari_suit": {"display_name": "Punjabi Phulkari Suit", "regions": ["North India", "Punjab"], "decorations": ["phulkari"], "stitching": "stitched_layered"},
+        "sharara_suit": {"display_name": "Sharara Suit", "regions": ["North India", "Uttar Pradesh (Awadh/Lucknow heritage)", "Pan-Indian"], "stitching": "stitched_flared_bifurcated", "default_3d_archetype": "sharara_suit"},
+        "gharara_suit": {"display_name": "Gharara Suit", "regions": ["North India", "Uttar Pradesh"], "stitching": "stitched_knee_gathered_flared", "default_3d_archetype": "sharara_suit"},
+        "palazzo_suit": {"display_name": "Palazzo Suit", "regions": ["Contemporary Pan-Indian"], "stitching": "stitched_wide_leg_layered"},
+        "straight_cut_suit": {"display_name": "Straight-Cut Suit", "regions": ["Pan-Indian"], "stitching": "stitched_layered"},
+        "a_line_suit": {"display_name": "A-Line Suit", "regions": ["Pan-Indian"], "stitching": "stitched_flared_layered", "default_3d_archetype": "anarkali_flared"},
+        "angrakha_suit": {"display_name": "Angrakha Suit", "regions": ["North India", "West India", "Rajasthan heritage"], "stitching": "stitched_asymmetric_overlap"},
+        "punjabi_kurta_pajama": {"display_name": "Punjabi Kurta Pajama", "regions": ["North India", "Punjab"], "stitching": "stitched_two_piece"},
+        "pathani_suit": {"display_name": "Pathani Suit", "regions": ["North India"], "stitching": "stitched_collared_two_piece"},
+        "salwar_suit": {"display_name": "Classic Salwar Suit", "regions": ["Pan-Indian"], "stitching": "stitched_layered"}
+      }
+    },
+    "lehenga_and_bridal": {
+      "display_name": "Lehenga & Bridal Attire",
+      "canonical_category": "traditional",
+      "default_3d_archetype": "lehenga_flared",
+      "default_construction": "three_piece_flared_gored",
+      "components": ["flared_skirt", "choli", "dupatta", "waistband", "kalis_panels", "can_can_layers", "border", "embroidery_zone"],
+      "subcategories": {
+        "bridal_lehenga": {"display_name": "Bridal Lehenga", "regions": ["Pan-Indian", "North India"], "decorations": ["zardozi", "zari"], "stitching": "stitched_can_can_flared"},
+        "ghagra_choli": {"display_name": "Ghagra Choli", "regions": ["West India", "Rajasthan", "North India"], "stitching": "stitched_gathered_flared"},
+        "chaniya_choli": {"display_name": "Chaniya Choli", "regions": ["West India", "Gujarat"], "decorations": ["mirror_work", "kutch_embroidery"], "stitching": "stitched_flared_three_piece"},
+        "rajasthani_lehenga": {"display_name": "Rajasthani Lehenga", "regions": ["West India", "Rajasthan"], "decorations": ["gota_patti", "bandhani"], "stitching": "stitched_flared"},
+        "gujarati_chaniya_choli": {"display_name": "Gujarati Chaniya Choli", "regions": ["West India", "Gujarat"], "decorations": ["mirror_work", "kutch_embroidery"], "stitching": "stitched_flared"},
+        "banarasi_lehenga": {"display_name": "Banarasi Lehenga", "regions": ["North India"], "weave": "banarasi_brocade", "decorations": ["zari"], "stitching": "stitched_flared"},
+        "velvet_lehenga": {"display_name": "Velvet Lehenga", "regions": ["North India", "Pan-Indian"], "decorations": ["zardozi", "sequin_work"], "stitching": "stitched_structured_flared"},
+        "embroidered_lehenga": {"display_name": "Embroidered Lehenga", "regions": ["Pan-Indian"], "decorations": ["resham_embroidery", "aari_work"], "stitching": "stitched_flared"},
+        "mirror_work_lehenga": {"display_name": "Mirror-Work Lehenga", "regions": ["West India", "Pan-Indian"], "decorations": ["mirror_work"], "stitching": "stitched_flared"},
+        "gota_patti_lehenga": {"display_name": "Gota Patti Lehenga", "regions": ["West India", "Rajasthan"], "decorations": ["gota_patti"], "stitching": "stitched_flared"},
+        "zardozi_lehenga": {"display_name": "Zardozi Lehenga", "regions": ["North India", "Pan-Indian"], "decorations": ["zardozi"], "stitching": "stitched_flared"},
+        "contemporary_designer_lehenga": {"display_name": "Contemporary Designer Lehenga", "regions": ["Contemporary Pan-Indian"], "stitching": "stitched_sculpted_flared"},
+        "indo_western_lehenga": {"display_name": "Indo-Western Lehenga", "regions": ["Contemporary Pan-Indian"], "stitching": "stitched_hybrid_flared"},
+        "lehenga": {"display_name": "Classic Lehenga Choli", "regions": ["Pan-Indian"], "stitching": "stitched_flared"}
+      }
+    },
+    "kurta_and_ethnic_upperwear": {
+      "display_name": "Kurtas & Ethnic Upperwear",
+      "canonical_category": "traditional",
+      "default_3d_archetype": "kurta_tunic",
+      "default_construction": "stitched_tunic_or_structured_coat",
+      "components": ["placket", "collar", "neckline", "side_slits_chak", "buttons", "sleeve", "hem", "embroidery", "layer_over_kurta"],
+      "subcategories": {
+        "straight_kurta": {"display_name": "Straight Kurta", "regions": ["Pan-Indian"], "stitching": "stitched_slit_tunic"},
+        "a_line_kurta": {"display_name": "A-Line Kurta", "regions": ["Pan-Indian"], "stitching": "stitched_flared_tunic", "default_3d_archetype": "anarkali_flared"},
+        "anarkali_kurta": {"display_name": "Anarkali Kurta", "regions": ["North India", "Pan-Indian"], "stitching": "stitched_kalidar_flared", "default_3d_archetype": "anarkali_flared"},
+        "angrakha_kurta": {"display_name": "Angrakha Kurta", "regions": ["North India", "West India"], "stitching": "stitched_asymmetric_overlap"},
+        "short_kurti": {"display_name": "Short Kurti", "regions": ["Contemporary Pan-Indian"], "stitching": "stitched_hip_tunic"},
+        "long_kurti": {"display_name": "Long Kurti", "regions": ["Pan-Indian"], "stitching": "stitched_slit_tunic"},
+        "high_low_kurta": {"display_name": "High-Low Kurta", "regions": ["Contemporary Pan-Indian"], "stitching": "stitched_asymmetric_hem"},
+        "asymmetric_kurta": {"display_name": "Asymmetric Kurta", "regions": ["Contemporary Pan-Indian"], "stitching": "stitched_asymmetric"},
+        "jacket_style_kurta": {"display_name": "Jacket-Style Kurta", "regions": ["Pan-Indian"], "stitching": "layered_tunic_jacket", "default_3d_archetype": "layered_ethnic_jacket"},
+        "pathani_kurta": {"display_name": "Pathani Kurta", "regions": ["North India"], "stitching": "stitched_collared_curved_hem"},
+        "nehru_jacket": {"display_name": "Nehru Jacket", "regions": ["Pan-Indian"], "stitching": "stitched_sleeveless_band_collar_vest", "default_3d_archetype": "nehru_jacket"},
+        "bandhgala": {"display_name": "Bandhgala Jacket / Suit", "regions": ["North India", "Rajasthan", "Pan-Indian"], "stitching": "stitched_tailored_high_collar", "default_3d_archetype": "sherwani_coat"},
+        "achkan": {"display_name": "Achkan", "regions": ["North India"], "stitching": "stitched_knee_tailored_coat", "default_3d_archetype": "sherwani_coat"},
+        "sherwani": {"display_name": "Sherwani", "regions": ["North India", "Pan-Indian"], "stitching": "stitched_tailored_royal_coat", "default_3d_archetype": "sherwani_coat"},
+        "jodhpuri_suit": {"display_name": "Jodhpuri Suit", "regions": ["West India", "Rajasthan", "North India"], "stitching": "stitched_bandhgala_suit", "default_3d_archetype": "sherwani_coat"},
+        "indian_waistcoat": {"display_name": "Indian Waistcoat (Sadri / Bandi)", "regions": ["Pan-Indian"], "stitching": "stitched_sleeveless_vest", "default_3d_archetype": "nehru_jacket"},
+        "kurta": {"display_name": "Classic Kurta", "regions": ["Pan-Indian"], "stitching": "stitched_slit_tunic"}
+      }
+    },
+    "mens_ethnic_and_draped": {
+      "display_name": "Men's Traditional & Draped Attire",
+      "canonical_category": "traditional",
+      "default_3d_archetype": "draped_dhoti",
+      "default_construction": "unstitched_or_stitched_mens_ethnic",
+      "components": ["waist_wrap", "pleated_kachcha", "decorative_border", "angavastram_stole", "kurta", "bandhgala_collar"],
+      "subcategories": {
+        "dhoti": {"display_name": "Dhoti", "regions": ["Pan-Indian"], "stitching": "unstitched_bifurcated_draped", "default_3d_archetype": "draped_dhoti"},
+        "veshti": {"display_name": "Tamil Veshti", "regions": ["South India", "Tamil Nadu"], "stitching": "unstitched_cylindrical_wrap", "default_3d_archetype": "draped_veshti"},
+        "mundu": {"display_name": "Kerala Mundu", "regions": ["South India", "Kerala"], "stitching": "unstitched_cylindrical_wrap", "default_3d_archetype": "draped_veshti"},
+        "lungi": {"display_name": "Lungi", "regions": ["South India", "East India", "Pan-Indian"], "stitching": "unstitched_or_tubular_wrap", "default_3d_archetype": "draped_veshti"},
+        "pancha": {"display_name": "Andhra / Telangana Pancha", "regions": ["South India", "Andhra Pradesh", "Telangana"], "stitching": "unstitched_bifurcated_or_wrap", "default_3d_archetype": "draped_dhoti"},
+        "kurta_pajama": {"display_name": "Kurta Pajama", "regions": ["Pan-Indian"], "stitching": "stitched_two_piece", "default_3d_archetype": "kurta_tunic"},
+        "sadri": {"display_name": "Sadri Vest", "regions": ["North India", "East India"], "stitching": "stitched_sleeveless_vest", "default_3d_archetype": "nehru_jacket"},
+        "modi_jacket": {"display_name": "Modi / Bandi Jacket", "regions": ["Pan-Indian"], "stitching": "stitched_sleeveless_vest", "default_3d_archetype": "nehru_jacket"},
+        "angavastram": {"display_name": "Angavastram Stole", "regions": ["South India", "East India", "Pan-Indian"], "stitching": "unstitched_shoulder_drape", "default_3d_archetype": "dupatta_drape"},
+        "contemporary_indo_western_men": {"display_name": "Contemporary Men's Indo-Western Set", "regions": ["Contemporary Pan-Indian"], "stitching": "stitched_asymmetric_layered", "default_3d_archetype": "layered_ethnic_jacket"}
+      }
+    },
+    "northeast_indian": {
+      "display_name": "Northeast Indian Traditional & Woven Attire",
+      "canonical_category": "traditional",
+      "default_3d_archetype": "draped_saree",
+      "regional_traditions_note": "Motif styles overlap across Northeast ateliers and handlooms; visual geometry alone must not assign exclusive community identity.",
+      "components": ["lower_wrap_mekhela_or_phanek", "upper_drape_chador_or_innaphi", "woven_border", "blouse", "shawl_wrap"],
+      "subcategories": {
+        "assamese_mekhela_chador": {"display_name": "Assamese Mekhela Chador", "regions": ["Northeast India", "Assam"], "stitching": "two_piece_stitched_and_draped", "default_3d_archetype": "mekhela_chador"},
+        "assamese_gamusa": {"display_name": "Assamese Gamusa Woven Cloth", "regions": ["Northeast India", "Assam"], "stitching": "unstitched_woven_cloth", "default_3d_archetype": "dupatta_drape"},
+        "manipuri_phanek": {"display_name": "Manipuri Phanek", "regions": ["Northeast India", "Manipur"], "stitching": "unstitched_cylindrical_wrap", "default_3d_archetype": "draped_veshti"},
+        "innaphi": {"display_name": "Manipuri Innaphi", "regions": ["Northeast India", "Manipur"], "stitching": "unstitched_shoulder_drape", "default_3d_archetype": "dupatta_drape"},
+        "tripuri_rignai": {"display_name": "Tripuri Rignai", "regions": ["Northeast India", "Tripura"], "stitching": "unstitched_lower_wrap", "default_3d_archetype": "draped_veshti"},
+        "risa": {"display_name": "Tripuri Risa", "regions": ["Northeast India", "Tripura"], "stitching": "unstitched_upper_torso_wrap", "default_3d_archetype": "dupatta_drape"},
+        "riha": {"display_name": "Assamese Riha", "regions": ["Northeast India", "Assam"], "stitching": "unstitched_waist_chest_drape", "default_3d_archetype": "dupatta_drape"},
+        "naga_textile_garment": {"display_name": "Naga Woven Shawl & Wrap", "regions": ["Northeast India", "Nagaland"], "stitching": "unstitched_woven_shawl_or_wrap", "default_3d_archetype": "dupatta_drape"},
+        "mizo_puan": {"display_name": "Mizo Puan", "regions": ["Northeast India", "Mizoram"], "stitching": "unstitched_woven_wrap", "default_3d_archetype": "draped_veshti"},
+        "khasi_jainsem": {"display_name": "Khasi Jainsem", "regions": ["Northeast India", "Meghalaya"], "stitching": "pinned_two_piece_drape", "default_3d_archetype": "draped_saree"},
+        "garo_dakmanda": {"display_name": "Garo Dakmanda", "regions": ["Northeast India", "Meghalaya"], "stitching": "unstitched_woven_lower_wrap", "default_3d_archetype": "draped_veshti"},
+        "arunachal_woven_garment": {"display_name": "Arunachal Pradesh Woven Coat & Wrap", "regions": ["Northeast India", "Arunachal Pradesh"], "stitching": "handloom_tunic_or_wrap", "default_3d_archetype": "kurta_tunic"},
+        "sikkimese_bakhu": {"display_name": "Sikkimese Bakhu / Kho", "regions": ["Northeast India", "Sikkim", "Himalayan"], "stitching": "belted_wrapped_cloak_dress", "default_3d_archetype": "pheran_robe"}
+      }
+    },
+    "himalayan_and_north": {
+      "display_name": "Himalayan & North Indian Regional Attire",
+      "canonical_category": "traditional",
+      "default_3d_archetype": "pheran_robe",
+      "components": ["wool_outer_robe", "woven_shawl_layer", "traditional_cap", "regional_border", "collar_slit"],
+      "subcategories": {
+        "himachali_attire": {"display_name": "Himachali Traditional Attire", "regions": ["Himalayan", "Himachal Pradesh"], "stitching": "wool_draped_or_stitched_layered", "default_3d_archetype": "pheran_robe"},
+        "kullu_woven_garment": {"display_name": "Kullu Woven Pattu / Shawl Garment", "regions": ["Himalayan", "Himachal Pradesh"], "stitching": "woven_pinned_wrap_or_jacket", "default_3d_archetype": "dupatta_drape"},
+        "kinnauri_shawl_garment": {"display_name": "Kinnauri Shawl & Coat", "regions": ["Himalayan", "Himachal Pradesh"], "stitching": "wool_geometric_border_wrap", "default_3d_archetype": "dupatta_drape"},
+        "pahari_traditional_clothing": {"display_name": "Pahari Traditional Clothing", "regions": ["Himalayan", "North India"], "stitching": "cold_weather_wool_layered", "default_3d_archetype": "pheran_robe"},
+        "ladakhi_goncha": {"display_name": "Ladakhi Goncha", "regions": ["Himalayan", "Ladakh"], "stitching": "thick_wool_belted_overlapping_robe", "default_3d_archetype": "pheran_robe"},
+        "kashmiri_pheran": {"display_name": "Kashmiri Pheran", "regions": ["Himalayan", "North India", "Jammu & Kashmir"], "decorations": ["aari_work", "sozni_embroidery"], "stitching": "voluminous_wool_tunic", "default_3d_archetype": "pheran_robe"},
+        "kashmiri_pashmina_garment": {"display_name": "Kashmiri Pashmina Shawl / Ensemble", "regions": ["Himalayan", "Jammu & Kashmir"], "decorations": ["kashmiri_aari", "kani_weave"], "stitching": "fine_wool_shawl_drape", "default_3d_archetype": "dupatta_drape"},
+        "uttarakhand_traditional": {"display_name": "Uttarakhand Traditional Attire (Pichora / Ghagra)", "regions": ["Himalayan", "Uttarakhand"], "stitching": "stitched_layered_and_wrap", "default_3d_archetype": "lehenga_flared"},
+        "dogri_traditional": {"display_name": "Dogri Traditional Clothing", "regions": ["North India", "Himalayan", "Jammu"], "stitching": "stitched_pleated_layered", "default_3d_archetype": "kurta_tunic"},
+        "punjabi_regional": {"display_name": "Punjabi Regional Attire", "regions": ["North India", "Punjab"], "decorations": ["phulkari"], "stitching": "stitched_pleated_layered", "default_3d_archetype": "salwar_suit"}
+      }
+    },
+    "western_and_central": {
+      "display_name": "Western & Central Indian Traditional Attire",
+      "canonical_category": "traditional",
+      "default_3d_archetype": "lehenga_flared",
+      "subcategories": {
+        "rajasthani_ghagra": {"display_name": "Rajasthani Ghagra & Odhni", "regions": ["West India", "Rajasthan"], "decorations": ["gota_patti"], "stitching": "stitched_pleated_skirt_drape", "default_3d_archetype": "lehenga_flared"},
+        "bandhani_garment": {"display_name": "Bandhani Tie-Dye Garment", "regions": ["West India", "Gujarat", "Rajasthan"], "pattern": "bandhani", "stitching": "draped_or_stitched"},
+        "ajrakh_garment": {"display_name": "Ajrakh Block-Printed Garment", "regions": ["West India", "Gujarat (Kutch)", "Rajasthan"], "pattern": "ajrakh", "stitching": "stitched_or_draped", "default_3d_archetype": "kurta_tunic"},
+        "kutchi_embroidered_garment": {"display_name": "Kutchi Embroidered Garment", "regions": ["West India", "Gujarat (Kutch)"], "decorations": ["kutch_embroidery", "mirror_work"], "stitching": "stitched_flared"},
+        "rabari_inspired_garment": {"display_name": "Rabari-Inspired Embroidered Attire", "regions": ["West India", "Gujarat", "Rajasthan"], "decorations": ["mirror_work", "kutch_embroidery"], "stitching": "stitched_pleated"},
+        "maharashtrian_nauvari": {"display_name": "Maharashtrian Nauvari", "regions": ["West India", "Maharashtra"], "stitching": "unstitched_bifurcated_draped", "default_3d_archetype": "draped_saree"},
+        "malwa_central_textile": {"display_name": "Malwa & Central Indian Handloom Attire", "regions": ["Central India", "Madhya Pradesh"], "pattern": "bagru_printing", "stitching": "draped_or_stitched", "default_3d_archetype": "draped_saree"},
+        "gond_textile_design": {"display_name": "Gond-Inspired Printed Textile Garment", "regions": ["Central India"], "pattern": "gond_motif_print", "stitching": "stitched_or_draped", "default_3d_archetype": "kurta_tunic"},
+        "tribal_contemporary_fashion": {"display_name": "Tribal-Inspired Contemporary Indian Fashion", "regions": ["Central India", "East India", "Contemporary Pan-Indian"], "stitching": "stitched_fusion", "default_3d_archetype": "fusion_dress"}
+      }
+    },
+    "eastern_and_southern": {
+      "display_name": "Eastern & Southern Indian Traditional Attire",
+      "canonical_category": "traditional",
+      "default_3d_archetype": "draped_saree",
+      "subcategories": {
+        "tamil_pavadai": {"display_name": "Tamil Pattu Pavadai", "regions": ["South India", "Tamil Nadu"], "stitching": "stitched_silk_skirt_blouse", "default_3d_archetype": "lehenga_flared"},
+        "pavadai_dhavani": {"display_name": "Pavadai Dhavani (Half-Saree)", "regions": ["South India", "Tamil Nadu", "Andhra Pradesh", "Karnataka"], "stitching": "skirt_blouse_plus_draped_dhavani", "default_3d_archetype": "lehenga_flared"},
+        "coorg_traditional": {"display_name": "Coorg (Kodagu) Traditional Saree Drape", "regions": ["South India", "Karnataka (Kodagu)"], "stitching": "unstitched_back_pleated_shoulder_brooch_drape", "default_3d_archetype": "draped_saree"}
+      }
+    },
+    "indian_modern_and_fusion": {
+      "display_name": "Modern Indian & Indo-Western Fusion",
+      "canonical_category": "traditional",
+      "default_3d_archetype": "fusion_dress",
+      "components": ["structured_bodice", "draped_pallu_overlay", "dhoti_drape_leg", "cape_layer", "jacket_overlay", "belted_waist"],
+      "subcategories": {
+        "indo_western_dress": {"display_name": "Indo-Western Dress", "regions": ["Contemporary Pan-Indian"], "stitching": "stitched_fusion", "default_3d_archetype": "fusion_dress"},
+        "indo_western_gown": {"display_name": "Indo-Western Evening Gown", "regions": ["Contemporary Pan-Indian"], "stitching": "stitched_structured_gown", "default_3d_archetype": "anarkali_flared"},
+        "fusion_saree_gown": {"display_name": "Fusion Pre-Draped Saree Gown", "regions": ["Contemporary Pan-Indian"], "stitching": "hybrid_stitched_draped", "default_3d_archetype": "draped_saree"},
+        "dhoti_pants": {"display_name": "Dhoti Pants", "regions": ["Contemporary Pan-Indian"], "stitching": "stitched_draped_cowl_trouser", "default_3d_archetype": "draped_dhoti"},
+        "dhoti_dress": {"display_name": "Dhoti Draped Dress", "regions": ["Contemporary Pan-Indian"], "stitching": "hybrid_stitched_draped", "default_3d_archetype": "fusion_dress"},
+        "cape_kurta": {"display_name": "Cape Kurta Ensemble", "regions": ["Contemporary Pan-Indian"], "stitching": "layered_kurta_with_cape", "default_3d_archetype": "layered_ethnic_jacket"},
+        "jacket_kurta": {"display_name": "Jacket Kurta Set", "regions": ["Contemporary Pan-Indian"], "stitching": "layered_stitched", "default_3d_archetype": "layered_ethnic_jacket"},
+        "coord_set": {"display_name": "Modern Co-ord Set", "regions": ["Contemporary Pan-Indian", "Global"], "stitching": "stitched_two_piece"},
+        "ethnic_coord_set": {"display_name": "Ethnic Co-ord Set", "regions": ["Contemporary Pan-Indian"], "stitching": "stitched_printed_two_piece"},
+        "contemporary_draped_dress": {"display_name": "Contemporary Draped Dress", "regions": ["Contemporary Pan-Indian"], "stitching": "hybrid_draped", "default_3d_archetype": "fusion_dress"},
+        "saree_inspired_western_dress": {"display_name": "Saree-Inspired Western Dress", "regions": ["Contemporary Pan-Indian"], "stitching": "hybrid_draped", "default_3d_archetype": "draped_saree"},
+        "corset_lehenga": {"display_name": "Corset Lehenga", "regions": ["Contemporary Pan-Indian"], "stitching": "stitched_boned_bodice_flared_skirt", "default_3d_archetype": "lehenga_flared"},
+        "crop_top_lehenga": {"display_name": "Crop Top Lehenga", "regions": ["Contemporary Pan-Indian"], "stitching": "stitched_flared_skirt_crop_top", "default_3d_archetype": "lehenga_flared"},
+        "palazzo_jumpsuit": {"display_name": "Ethnic Palazzo Jumpsuit", "regions": ["Contemporary Pan-Indian"], "stitching": "stitched_one_piece_wide_leg"},
+        "kurta_dress": {"display_name": "Kurta Shirt-Dress", "regions": ["Contemporary Pan-Indian"], "stitching": "stitched_tunic_dress", "default_3d_archetype": "kurta_tunic"},
+        "contemporary_bridal_wear": {"display_name": "Contemporary Indian Bridal Wear", "regions": ["Contemporary Pan-Indian"], "stitching": "stitched_layered_embroidered", "default_3d_archetype": "lehenga_flared"},
+        "modern_ethnic_streetwear": {"display_name": "Modern Indian Ethnic Streetwear", "regions": ["Contemporary Pan-Indian"], "stitching": "stitched_relaxed_fusion", "default_3d_archetype": "layered_ethnic_jacket"},
+        "designer_fusion_outfit": {"display_name": "Designer Fusion Outfit", "regions": ["Contemporary Pan-Indian"], "stitching": "hybrid_draped_layered", "default_3d_archetype": "fusion_dress"}
+      }
+    }
+  },
+  "fabric_families": {
+    "natural": ["cotton", "silk", "wool", "linen", "jute", "khadi"],
+    "silk_varieties": ["mulberry_silk", "tussar_silk", "eri_silk", "muga_silk", "kanchipuram_silk", "banarasi_silk", "mysore_silk"],
+    "textile_categories": ["chanderi", "maheshwari", "ikat", "patola", "jamdani", "chikankari", "khadi", "handloom_cotton", "handloom_silk", "blended_fabric", "georgette", "chiffon", "crepe", "velvet", "organza", "net", "satin", "denim"]
+  },
+  "weaving_techniques": ["ikat_weaving", "jamdani_weaving", "patola_double_ikat", "banarasi_brocade", "korvai_temple_border", "khat_open_weave", "handloom_plain_weave", "twill_weave", "kani_weave", "ribbed_knit"],
+  "surface_decorations": ["zari", "zardozi", "gota_patti", "phulkari", "chikankari", "kantha", "kasuti", "mirror_work", "kutch_embroidery", "aari_work", "resham_embroidery", "sozni_embroidery", "sequin_work", "beadwork"],
+  "print_patterns": ["bandhani", "leheriya", "ajrakh", "bagru_printing", "kalamkari", "block_printing", "gond_motif_print", "floral", "striped", "checkered", "geometric", "solid"],
+  "occasions_and_contexts": [
+    "everyday_wear",
+    "office_wear",
+    "casual_ethnic_wear",
+    "festive_wear",
+    "wedding_wear",
+    "bridal_wear",
+    "religious_and_ceremonial",
+    "regional_celebration",
+    "cultural_performance",
+    "contemporary_fashion_event"
+  ]
+}
