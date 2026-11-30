@@ -11,7 +11,7 @@ from __future__ import annotations
 import logging
 import os
 import secrets
-from typing import Any, Dict, List, Optional
+from typing import Any, Dict, List, Optional, Tuple
 
 from fastapi import APIRouter, Depends, File, Form, HTTPException, Query, Request, UploadFile, status
 from pydantic import BaseModel, Field
@@ -1395,6 +1395,85 @@ async def validate_fitted_glb(
         "visual_validation": vis.model_dump(),
         "critic_report": critic_rep.model_dump(),
     }
+
+
+@router.get("/indian-fashion/taxonomy")
+def get_indian_fashion_taxonomy_summary(
+    current_user: UserContext = Depends(get_current_user),
+):
+    """Returns Phase 18.0 hierarchical Indian & global fashion taxonomy summary."""
+    from backend.app.services.garments.intelligence.indian_fashion_taxonomy import indian_fashion_taxonomy
+
+    return {
+        "owner_id": current_user.user_id,
+        **indian_fashion_taxonomy.get_summary(),
+        "cultural_pluralism_policy": indian_fashion_taxonomy.data.get("cultural_pluralism_policy", {}),
+    }
+
+
+@router.post("/indian-fashion/analyze")
+async def analyze_indian_fashion_garment(
+    image: Optional[UploadFile] = File(None),
+    rear_image: Optional[UploadFile] = File(None),
+    side_image: Optional[UploadFile] = File(None),
+    description: Optional[str] = Form(None),
+    category_hint: Optional[str] = Form(None),
+    subcategory_hint: Optional[str] = Form(None),
+    current_user: UserContext = Depends(get_current_user),
+):
+    """Runs Phase 18.1 multimodal & multi-view Indian textile, component, construction, occasion & regional intelligence."""
+    import io
+    from PIL import Image
+    from backend.app.core.upload_validation import read_and_validate_image_upload
+    from backend.app.services.intelligence.indian_fashion_intelligence import indian_fashion_intelligence
+    from backend.app.services.intelligence.indian_multiview_analyzer import indian_multiview_analyzer
+
+    async def _load_optional(uf: Optional[UploadFile], name: str) -> Optional[Image.Image]:
+        if uf is None:
+            return None
+        raw = await read_and_validate_image_upload(uf, field_name=name)
+        return Image.open(io.BytesIO(raw)).convert("RGB")
+
+    pil_img = await _load_optional(image, "image")
+    pil_rear = await _load_optional(rear_image, "rear_image")
+    pil_side = await _load_optional(side_image, "side_image")
+
+    if pil_img is None and pil_rear is None and pil_side is None and not description and not subcategory_hint:
+        raise HTTPException(status_code=400, detail="Provide an uploaded image, garment description, or subcategory hint.")
+
+    primary_img = pil_img or pil_rear or pil_side
+    res = indian_fashion_intelligence.analyze_garment(
+        primary_img,
+        description=description,
+        category_hint=category_hint,
+        subcategory_hint=subcategory_hint,
+    )
+
+    views: List[Tuple[str, Image.Image, Optional[str]]] = []
+    if pil_img is not None:
+        views.append(("front_upload", pil_img, "front"))
+    if pil_rear is not None:
+        views.append(("rear_upload", pil_rear, "back"))
+    if pil_side is not None:
+        views.append(("side_upload", pil_side, "side"))
+    mv_result = (
+        indian_multiview_analyzer.analyze_multiview(
+            views, description=description, category_hint=category_hint, subcategory_hint=subcategory_hint
+        )
+        if views
+        else None
+    )
+
+    return {
+        "owner_id": current_user.user_id,
+        "result": res.model_dump(),
+        "multiview_fusion": mv_result.model_dump() if mv_result is not None else None,
+        "dataset_provenance_policy": {
+            "private_uploads_excluded_from_training": True,
+            "commercial_weight_policy": "Strict separation between open-licensed weights and non-commercial research benchmarks.",
+        },
+    }
+
 
 
 

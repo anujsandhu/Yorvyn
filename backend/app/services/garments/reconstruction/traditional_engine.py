@@ -56,7 +56,18 @@ class TraditionalWearReconstructionEngine(IGarmentReconstructionEngine):
 
     @property
     def supported_subcategories(self) -> List[str]:
-        return ["kurta", "sherwani", "saree", "lehenga", "salwar_suit", "traditional_jacket"]
+        return [
+            "kurta", "straight_kurta", "a_line_kurta", "anarkali_kurta", "angrakha_kurta",
+            "short_kurti", "long_kurti", "pathani_kurta", "sherwani", "achkan", "bandhgala",
+            "jodhpuri_suit", "nehru_jacket", "sadri", "modi_jacket", "indian_waistcoat",
+            "saree", "banarasi_saree", "kanjivaram_saree", "chanderi_saree", "maheshwari_saree",
+            "paithani_saree", "bandhani_saree", "patola_saree", "sambalpuri_saree", "tant_saree",
+            "jamdani_saree", "kasavu_saree", "mekhela_chador", "assamese_mekhela_chador", "nauvari_saree",
+            "lehenga", "bridal_lehenga", "ghagra_choli", "chaniya_choli", "anarkali_suit",
+            "salwar_suit", "punjabi_salwar_suit", "patiala_suit", "sharara_suit", "gharara_suit",
+            "dhoti", "veshti", "mundu", "lungi", "pancha", "dhoti_pants", "kashmiri_pheran",
+            "ladakhi_goncha", "sikkimese_bakhu", "fusion_saree_gown", "indo_western_dress",
+        ]
 
     def reconstruct(
         self,
@@ -71,6 +82,40 @@ class TraditionalWearReconstructionEngine(IGarmentReconstructionEngine):
         **kwargs
     ) -> ReconstructionOutput:
         start_t = time.perf_counter()
+
+        from backend.app.services.garments.intelligence.indian_fashion_taxonomy import indian_fashion_taxonomy
+        from .indian_draped_engine import IndianDrapedGarmentBuilder
+
+        evidence_plan = kwargs.get("evidence_plan")
+        tier = str(getattr(evidence_plan, "reconstruction_fidelity_tier", "pattern_constructed")) if evidence_plan is not None else "pattern_constructed"
+        has_back = (back_image is not None) or (getattr(evidence_plan, "back_geometry_evidence_status", None) == "OBSERVED")
+
+        sub_l = (subcategory or "kurta").lower().strip()
+        archetype = indian_fashion_taxonomy.get_3d_archetype(sub_l, category)
+        if archetype in {"draped_saree", "mekhela_chador", "fusion_dress"}:
+            return IndianDrapedGarmentBuilder.build_saree_ensemble(
+                category=category, subcategory=subcategory, fit=fit,
+                intelligence=intelligence, has_back_view=has_back,
+                engine_id=self.engine_id, provenance_tier=tier,
+            )
+        if archetype in {"draped_dhoti", "draped_veshti"}:
+            return IndianDrapedGarmentBuilder.build_dhoti_or_veshti(
+                category=category, subcategory=subcategory, fit=fit,
+                intelligence=intelligence, has_back_view=has_back,
+                engine_id=self.engine_id, provenance_tier=tier,
+            )
+        if archetype in {"lehenga_flared", "anarkali_flared"}:
+            return IndianDrapedGarmentBuilder.build_lehenga_ensemble(
+                category=category, subcategory=subcategory, fit=fit,
+                intelligence=intelligence, has_back_view=has_back,
+                engine_id=self.engine_id, provenance_tier=tier,
+            )
+        if archetype in {"pheran_robe", "nehru_jacket", "sherwani_coat"}:
+            return IndianDrapedGarmentBuilder.build_ethnic_vest_or_coat(
+                category=category, subcategory=subcategory, fit=fit,
+                intelligence=intelligence, has_back_view=has_back,
+                engine_id=self.engine_id, provenance_tier=tier,
+            )
 
         proportions = GarmentProportionsEstimator.estimate(
             category=category,
