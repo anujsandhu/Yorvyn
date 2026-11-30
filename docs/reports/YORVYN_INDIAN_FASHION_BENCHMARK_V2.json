@@ -1,0 +1,1436 @@
+{
+  "benchmark_id": "YORVYN_INDIAN_FASHION_BENCHMARK_V2",
+  "generated_at": "2026-11-30T03:59:48.502418+00:00",
+  "phase18_0_discrepancy_resolution": {
+    "manifest_v1_total": 1184,
+    "manifest_v1_splits_all_14_classes": {
+      "train": 825,
+      "val": 175,
+      "test": 184
+    },
+    "probe_v1_eligible_13_classes": {
+      "train": 823,
+      "val": 175,
+      "test": 183
+    },
+    "exact_delta_explained": "Class 'nehru_jackets' had 3 curated samples (2 train, 0 val, 1 test) below V1 min_samples_per_class threshold and was excluded from probe training/evaluation (825-2=823, 184-1=183)."
+  },
+  "dataset_v2_summary": {
+    "schema_version": "18.1.0",
+    "generated_at": "2026-11-30T03:58:19.495534+00:00",
+    "curation_stats": {
+      "total_candidates_scanned": 2720,
+      "quality_rejected": 0,
+      "exact_duplicates_removed": 17,
+      "within_class_near_duplicates_removed": 819,
+      "cross_category_duplicates_removed": 574,
+      "conflicting_labels_flagged": 117,
+      "license_excluded": 0,
+      "non_apparel_filtered": 29,
+      "queued_for_human_review": 74
+    },
+    "total_curated_samples": 1281,
+    "split_counts": {
+      "train": 878,
+      "test": 210,
+      "val": 193
+    },
+    "split_sha256_leakage_count": 0,
+    "split_group_leakage_count": 0,
+    "class_distribution": {
+      "accessories": 120,
+      "dhoti_and_veshti": 26,
+      "dresses": 107,
+      "dupattas_and_stoles": 21,
+      "footwear": 120,
+      "jeans": 97,
+      "kurta_sets": 12,
+      "kurtas": 124,
+      "kurtis": 71,
+      "lehenga_and_bridal": 27,
+      "mekhela_chador": 18,
+      "northeast_tribal_attire": 11,
+      "pheran_and_himalayan": 17,
+      "regional_sarees_and_weaves": 89,
+      "regional_textile_swatches": 20,
+      "salwar_and_patiala": 36,
+      "salwar_and_punjabi": 17,
+      "sherwani_and_nehru_jacket": 19,
+      "shirts": 120,
+      "trousers": 89,
+      "tshirts": 120
+    },
+    "max_min_imbalance_ratio": 11.27,
+    "license_registry": {
+      "wikimedia_commons": {
+        "source_id": "wikimedia_commons",
+        "display_name": "Wikimedia Commons Official MediaWiki API",
+        "source_type": "public_commons",
+        "license_summary": "CC0 / Public Domain / CC BY / CC BY-SA (per-file verified extmetadata)",
+        "commercial_training_permitted": true,
+        "requires_attribution": true,
+        "share_alike": true,
+        "access_method": "Official MediaWiki API (action=query, prop=imageinfo)",
+        "usage_restrictions": "Exclude NC/ND/Fair-Use files; store attribution, artist, and license URL per file."
+      },
+      "yorvyn_phase13_wikimedia": {
+        "source_id": "yorvyn_phase13_wikimedia",
+        "display_name": "Yorvyn Phase 13.6/13.9 Local Wikimedia Subset",
+        "source_type": "public_commons",
+        "license_summary": "CC0 / CC BY / CC BY-SA reference garment photos",
+        "commercial_training_permitted": true,
+        "requires_attribution": true,
+        "share_alike": true,
+        "access_method": "Local validated files under data/datasets/phase_13_*",
+        "usage_restrictions": "Maintain attribution provenance manifest."
+      },
+      "ashraq/fashion-product-images-small": {
+        "source_id": "ashraq/fashion-product-images-small",
+        "display_name": "Myntra / Ashraq Fashion Product Images Small (HF Cache)",
+        "source_type": "academic_dataset",
+        "license_summary": "Research & Internal Evaluation Benchmark (commercial rights unverified)",
+        "commercial_training_permitted": false,
+        "requires_attribution": true,
+        "share_alike": false,
+        "access_method": "Local HuggingFace Hub cached parquet",
+        "usage_restrictions": "STRICTLY NON-COMMERCIAL. Never include in commercial production weights or redistributions."
+      },
+      "detection-datasets/fashionpedia": {
+        "source_id": "detection-datasets/fashionpedia",
+        "display_name": "Fashionpedia Component Segmentation Dataset (HF Cache)",
+        "source_type": "academic_dataset",
+        "license_summary": "CC BY-NC-SA 4.0",
+        "commercial_training_permitted": false,
+        "requires_attribution": true,
+        "share_alike": true,
+        "access_method": "Local HuggingFace Hub cached parquet",
+        "usage_restrictions": "STRICTLY NON-COMMERCIAL (NC clause). Component taxonomy & academic evaluation only."
+      },
+      "yorvyn_user_contributed": {
+        "source_id": "yorvyn_user_contributed",
+        "display_name": "Yorvyn Explicit Consent Contributors",
+        "source_type": "user_consent",
+        "license_summary": "Contributor-granted research/model-training consent with revocation right",
+        "commercial_training_permitted": false,
+        "requires_attribution": false,
+        "share_alike": false,
+        "access_method": "ConsentRegistry explicit opt-in API",
+        "usage_restrictions": "Requires explicit upload_consent AND separate training_consent; private wardrobe uploads excluded."
+      }
+    },
+    "readiness_matrix": {
+      "target_per_class_policy": 50,
+      "total_classes_tracked": 21,
+      "classes_training_eligible": 20,
+      "classes_commercially_ready_at_target": 0,
+      "classes": {
+        "accessories": {
+          "current_image_count": 120,
+          "licensed_image_count": 120,
+          "commercially_cleared_image_count": 0,
+          "annotated_image_count": 120,
+          "unique_source_count": 1,
+          "unique_product_or_group_count": 44,
+          "view_distribution": {
+            "front": 120
+          },
+          "training_eligible": true,
+          "collection_target": 50,
+          "remaining_collection_requirement": 0,
+          "commercial_remaining_requirement": 50
+        },
+        "dhoti_and_veshti": {
+          "current_image_count": 26,
+          "licensed_image_count": 26,
+          "commercially_cleared_image_count": 26,
+          "annotated_image_count": 26,
+          "unique_source_count": 1,
+          "unique_product_or_group_count": 21,
+          "view_distribution": {
+            "front": 26
+          },
+          "training_eligible": true,
+          "collection_target": 50,
+          "remaining_collection_requirement": 24,
+          "commercial_remaining_requirement": 24
+        },
+        "dresses": {
+          "current_image_count": 107,
+          "licensed_image_count": 107,
+          "commercially_cleared_image_count": 0,
+          "annotated_image_count": 107,
+          "unique_source_count": 1,
+          "unique_product_or_group_count": 29,
+          "view_distribution": {
+            "front": 107
+          },
+          "training_eligible": true,
+          "collection_target": 50,
+          "remaining_collection_requirement": 0,
+          "commercial_remaining_requirement": 50
+        },
+        "dupattas_and_stoles": {
+          "current_image_count": 21,
+          "licensed_image_count": 21,
+          "commercially_cleared_image_count": 0,
+          "annotated_image_count": 21,
+          "unique_source_count": 1,
+          "unique_product_or_group_count": 5,
+          "view_distribution": {
+            "front": 21
+          },
+          "training_eligible": true,
+          "collection_target": 50,
+          "remaining_collection_requirement": 29,
+          "commercial_remaining_requirement": 50
+        },
+        "footwear": {
+          "current_image_count": 120,
+          "licensed_image_count": 120,
+          "commercially_cleared_image_count": 0,
+          "annotated_image_count": 120,
+          "unique_source_count": 1,
+          "unique_product_or_group_count": 48,
+          "view_distribution": {
+            "front": 120
+          },
+          "training_eligible": true,
+          "collection_target": 50,
+          "remaining_collection_requirement": 0,
+          "commercial_remaining_requirement": 50
+        },
+        "fusion_indo_western": {
+          "current_image_count": 0,
+          "licensed_image_count": 0,
+          "commercially_cleared_image_count": 0,
+          "annotated_image_count": 0,
+          "unique_source_count": 0,
+          "unique_product_or_group_count": 0,
+          "view_distribution": {},
+          "training_eligible": false,
+          "collection_target": 50,
+          "remaining_collection_requirement": 50,
+          "commercial_remaining_requirement": 50
+        },
+        "jeans": {
+          "current_image_count": 97,
+          "licensed_image_count": 97,
+          "commercially_cleared_image_count": 0,
+          "annotated_image_count": 97,
+          "unique_source_count": 1,
+          "unique_product_or_group_count": 25,
+          "view_distribution": {
+            "front": 97
+          },
+          "training_eligible": true,
+          "collection_target": 50,
+          "remaining_collection_requirement": 0,
+          "commercial_remaining_requirement": 50
+        },
+        "kurta_sets": {
+          "current_image_count": 12,
+          "licensed_image_count": 12,
+          "commercially_cleared_image_count": 0,
+          "annotated_image_count": 12,
+          "unique_source_count": 1,
+          "unique_product_or_group_count": 5,
+          "view_distribution": {
+            "front": 12
+          },
+          "training_eligible": true,
+          "collection_target": 50,
+          "remaining_collection_requirement": 38,
+          "commercial_remaining_requirement": 50
+        },
+        "kurtas": {
+          "current_image_count": 124,
+          "licensed_image_count": 124,
+          "commercially_cleared_image_count": 4,
+          "annotated_image_count": 124,
+          "unique_source_count": 2,
+          "unique_product_or_group_count": 25,
+          "view_distribution": {
+            "front": 124
+          },
+          "training_eligible": true,
+          "collection_target": 50,
+          "remaining_collection_requirement": 0,
+          "commercial_remaining_requirement": 46
+        },
+        "kurtis": {
+          "current_image_count": 71,
+          "licensed_image_count": 71,
+          "commercially_cleared_image_count": 0,
+          "annotated_image_count": 71,
+          "unique_source_count": 1,
+          "unique_product_or_group_count": 12,
+          "view_distribution": {
+            "front": 71
+          },
+          "training_eligible": true,
+          "collection_target": 50,
+          "remaining_collection_requirement": 0,
+          "commercial_remaining_requirement": 50
+        },
+        "lehenga_and_bridal": {
+          "current_image_count": 27,
+          "licensed_image_count": 27,
+          "commercially_cleared_image_count": 27,
+          "annotated_image_count": 27,
+          "unique_source_count": 1,
+          "unique_product_or_group_count": 23,
+          "view_distribution": {
+            "front": 23,
+            "detail": 4
+          },
+          "training_eligible": true,
+          "collection_target": 50,
+          "remaining_collection_requirement": 23,
+          "commercial_remaining_requirement": 23
+        },
+        "mekhela_chador": {
+          "current_image_count": 18,
+          "licensed_image_count": 18,
+          "commercially_cleared_image_count": 18,
+          "annotated_image_count": 18,
+          "unique_source_count": 1,
+          "unique_product_or_group_count": 11,
+          "view_distribution": {
+            "front": 17,
+            "detail": 1
+          },
+          "training_eligible": true,
+          "collection_target": 50,
+          "remaining_collection_requirement": 32,
+          "commercial_remaining_requirement": 32
+        },
+        "northeast_tribal_attire": {
+          "current_image_count": 11,
+          "licensed_image_count": 11,
+          "commercially_cleared_image_count": 11,
+          "annotated_image_count": 11,
+          "unique_source_count": 1,
+          "unique_product_or_group_count": 4,
+          "view_distribution": {
+            "front": 11
+          },
+          "training_eligible": true,
+          "collection_target": 50,
+          "remaining_collection_requirement": 39,
+          "commercial_remaining_requirement": 39
+        },
+        "pheran_and_himalayan": {
+          "current_image_count": 17,
+          "licensed_image_count": 17,
+          "commercially_cleared_image_count": 17,
+          "annotated_image_count": 17,
+          "unique_source_count": 1,
+          "unique_product_or_group_count": 13,
+          "view_distribution": {
+            "front": 17
+          },
+          "training_eligible": true,
+          "collection_target": 50,
+          "remaining_collection_requirement": 33,
+          "commercial_remaining_requirement": 33
+        },
+        "regional_sarees_and_weaves": {
+          "current_image_count": 89,
+          "licensed_image_count": 89,
+          "commercially_cleared_image_count": 38,
+          "annotated_image_count": 89,
+          "unique_source_count": 3,
+          "unique_product_or_group_count": 65,
+          "view_distribution": {
+            "front": 82,
+            "detail": 5,
+            "draping": 2
+          },
+          "training_eligible": true,
+          "collection_target": 50,
+          "remaining_collection_requirement": 0,
+          "commercial_remaining_requirement": 12
+        },
+        "regional_textile_swatches": {
+          "current_image_count": 20,
+          "licensed_image_count": 20,
+          "commercially_cleared_image_count": 20,
+          "annotated_image_count": 20,
+          "unique_source_count": 1,
+          "unique_product_or_group_count": 17,
+          "view_distribution": {
+            "front": 19,
+            "back": 1
+          },
+          "training_eligible": true,
+          "collection_target": 50,
+          "remaining_collection_requirement": 30,
+          "commercial_remaining_requirement": 30
+        },
+        "salwar_and_punjabi": {
+          "current_image_count": 17,
+          "licensed_image_count": 17,
+          "commercially_cleared_image_count": 17,
+          "annotated_image_count": 17,
+          "unique_source_count": 1,
+          "unique_product_or_group_count": 14,
+          "view_distribution": {
+            "front": 17
+          },
+          "training_eligible": true,
+          "collection_target": 50,
+          "remaining_collection_requirement": 33,
+          "commercial_remaining_requirement": 33
+        },
+        "sherwani_and_nehru_jacket": {
+          "current_image_count": 19,
+          "licensed_image_count": 19,
+          "commercially_cleared_image_count": 19,
+          "annotated_image_count": 19,
+          "unique_source_count": 1,
+          "unique_product_or_group_count": 17,
+          "view_distribution": {
+            "front": 18,
+            "detail": 1
+          },
+          "training_eligible": true,
+          "collection_target": 50,
+          "remaining_collection_requirement": 31,
+          "commercial_remaining_requirement": 31
+        },
+        "shirts": {
+          "current_image_count": 120,
+          "licensed_image_count": 120,
+          "commercially_cleared_image_count": 0,
+          "annotated_image_count": 120,
+          "unique_source_count": 1,
+          "unique_product_or_group_count": 40,
+          "view_distribution": {
+            "front": 120
+          },
+          "training_eligible": true,
+          "collection_target": 50,
+          "remaining_collection_requirement": 0,
+          "commercial_remaining_requirement": 50
+        },
+        "trousers": {
+          "current_image_count": 89,
+          "licensed_image_count": 89,
+          "commercially_cleared_image_count": 0,
+          "annotated_image_count": 89,
+          "unique_source_count": 1,
+          "unique_product_or_group_count": 26,
+          "view_distribution": {
+            "front": 89
+          },
+          "training_eligible": true,
+          "collection_target": 50,
+          "remaining_collection_requirement": 0,
+          "commercial_remaining_requirement": 50
+        },
+        "tshirts": {
+          "current_image_count": 120,
+          "licensed_image_count": 120,
+          "commercially_cleared_image_count": 0,
+          "annotated_image_count": 120,
+          "unique_source_count": 1,
+          "unique_product_or_group_count": 63,
+          "view_distribution": {
+            "front": 120
+          },
+          "training_eligible": true,
+          "collection_target": 50,
+          "remaining_collection_requirement": 0,
+          "commercial_remaining_requirement": 50
+        }
+      }
+    }
+  },
+  "commercial_only_pool_summary": {
+    "total_commercial_cleared_samples": 197,
+    "per_class_counts": {
+      "dhoti_and_veshti": 26,
+      "kurtas": 4,
+      "lehenga_and_bridal": 27,
+      "mekhela_chador": 18,
+      "northeast_tribal_attire": 11,
+      "pheran_and_himalayan": 17,
+      "regional_sarees_and_weaves": 38,
+      "regional_textile_swatches": 20,
+      "salwar_and_punjabi": 17,
+      "sherwani_and_nehru_jacket": 19
+    }
+  },
+  "held_out_evaluation_contract": {
+    "eligible_classes": [
+      "accessories",
+      "dhoti_and_veshti",
+      "dresses",
+      "dupattas_and_stoles",
+      "footwear",
+      "jeans",
+      "kurta_sets",
+      "kurtas",
+      "kurtis",
+      "lehenga_and_bridal",
+      "mekhela_chador",
+      "northeast_tribal_attire",
+      "pheran_and_himalayan",
+      "regional_sarees_and_weaves",
+      "regional_textile_swatches",
+      "salwar_and_patiala",
+      "salwar_and_punjabi",
+      "sherwani_and_nehru_jacket",
+      "shirts",
+      "trousers",
+      "tshirts"
+    ],
+    "num_classes": 21,
+    "train_samples": 878,
+    "val_samples": 193,
+    "test_samples": 210,
+    "split_sha256_leakage_count": 0,
+    "split_group_leakage_count": 0,
+    "same_held_out_test_set_across_models": true
+  },
+  "model_comparison": {
+    "1_zero_shot_clip_vit_b32": {
+      "top1_accuracy": 0.5952,
+      "macro_f1": 0.4345,
+      "indian_subset_accuracy": 0.2111,
+      "western_subset_accuracy": 0.906,
+      "calibration": {
+        "nll": 2.2354,
+        "brier_score": 0.829,
+        "ece": 0.461,
+        "reliability_bins": [
+          {
+            "bin": 0,
+            "count": 40,
+            "accuracy": 0.15,
+            "confidence": 0.0881
+          },
+          {
+            "bin": 1,
+            "count": 165,
+            "accuracy": 0.6909,
+            "confidence": 0.1429
+          },
+          {
+            "bin": 2,
+            "count": 5,
+            "accuracy": 1.0,
+            "confidence": 0.218
+          }
+        ],
+        "selective_risk_coverage": [
+          {
+            "threshold": 0.45,
+            "coverage": 0.0,
+            "accuracy_on_covered": 1.0,
+            "risk": 0.0
+          },
+          {
+            "threshold": 0.6,
+            "coverage": 0.0,
+            "accuracy_on_covered": 1.0,
+            "risk": 0.0
+          },
+          {
+            "threshold": 0.75,
+            "coverage": 0.0,
+            "accuracy_on_covered": 1.0,
+            "risk": 0.0
+          },
+          {
+            "threshold": 0.85,
+            "coverage": 0.0,
+            "accuracy_on_covered": 1.0,
+            "risk": 0.0
+          },
+          {
+            "threshold": 0.9,
+            "coverage": 0.0,
+            "accuracy_on_covered": 1.0,
+            "risk": 0.0
+          }
+        ]
+      },
+      "per_class_metrics": {
+        "accessories": {
+          "test_support": 18,
+          "precision": 0.8571,
+          "recall": 1.0,
+          "f1": 0.9231
+        },
+        "dhoti_and_veshti": {
+          "test_support": 4,
+          "precision": 0.25,
+          "recall": 0.75,
+          "f1": 0.375
+        },
+        "dresses": {
+          "test_support": 16,
+          "precision": 0.3409,
+          "recall": 0.9375,
+          "f1": 0.5
+        },
+        "dupattas_and_stoles": {
+          "test_support": 4,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "footwear": {
+          "test_support": 18,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "jeans": {
+          "test_support": 15,
+          "precision": 0.9167,
+          "recall": 0.7333,
+          "f1": 0.8148
+        },
+        "kurta_sets": {
+          "test_support": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "kurtas": {
+          "test_support": 22,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "kurtis": {
+          "test_support": 11,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "lehenga_and_bridal": {
+          "test_support": 4,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "mekhela_chador": {
+          "test_support": 4,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "northeast_tribal_attire": {
+          "test_support": 2,
+          "precision": 0.3333,
+          "recall": 0.5,
+          "f1": 0.4
+        },
+        "pheran_and_himalayan": {
+          "test_support": 3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "regional_sarees_and_weaves": {
+          "test_support": 14,
+          "precision": 0.5714,
+          "recall": 0.5714,
+          "f1": 0.5714
+        },
+        "regional_textile_swatches": {
+          "test_support": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "salwar_and_patiala": {
+          "test_support": 13,
+          "precision": 0.0909,
+          "recall": 0.0769,
+          "f1": 0.0833
+        },
+        "salwar_and_punjabi": {
+          "test_support": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "sherwani_and_nehru_jacket": {
+          "test_support": 3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "shirts": {
+          "test_support": 18,
+          "precision": 0.75,
+          "recall": 1.0,
+          "f1": 0.8571
+        },
+        "trousers": {
+          "test_support": 14,
+          "precision": 0.6667,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "tshirts": {
+          "test_support": 18,
+          "precision": 1.0,
+          "recall": 0.6667,
+          "f1": 0.8
+        }
+      }
+    },
+    "2_phase18_0_v1_probe_on_v2_test": {
+      "available": true,
+      "full_v2_test_accuracy": 0.7762,
+      "v1_shared_classes_only_accuracy": 0.8859,
+      "note": "Evaluates Phase 18.0 V1 weights on V2 test split; misses newly added Wikimedia regional classes by construction."
+    },
+    "3_v2_calibrated_clip_probe_512d": {
+      "top1_accuracy": 0.8238,
+      "macro_f1": 0.7182,
+      "indian_subset_accuracy": 0.6889,
+      "western_subset_accuracy": 0.9402,
+      "calibration": {
+        "nll": 0.5258,
+        "brier_score": 0.2549,
+        "ece": 0.0341,
+        "reliability_bins": [
+          {
+            "bin": 2,
+            "count": 2,
+            "accuracy": 0.0,
+            "confidence": 0.2583
+          },
+          {
+            "bin": 3,
+            "count": 5,
+            "accuracy": 0.8,
+            "confidence": 0.3413
+          },
+          {
+            "bin": 4,
+            "count": 12,
+            "accuracy": 0.4167,
+            "confidence": 0.4576
+          },
+          {
+            "bin": 5,
+            "count": 16,
+            "accuracy": 0.4375,
+            "confidence": 0.55
+          },
+          {
+            "bin": 6,
+            "count": 20,
+            "accuracy": 0.65,
+            "confidence": 0.6552
+          },
+          {
+            "bin": 7,
+            "count": 19,
+            "accuracy": 0.7368,
+            "confidence": 0.7541
+          },
+          {
+            "bin": 8,
+            "count": 20,
+            "accuracy": 0.8,
+            "confidence": 0.855
+          },
+          {
+            "bin": 9,
+            "count": 116,
+            "accuracy": 0.9828,
+            "confidence": 0.9782
+          }
+        ],
+        "selective_risk_coverage": [
+          {
+            "threshold": 0.45,
+            "coverage": 0.9476,
+            "accuracy_on_covered": 0.8442,
+            "risk": 0.1558
+          },
+          {
+            "threshold": 0.6,
+            "coverage": 0.8333,
+            "accuracy_on_covered": 0.8971,
+            "risk": 0.1029
+          },
+          {
+            "threshold": 0.75,
+            "coverage": 0.7048,
+            "accuracy_on_covered": 0.9324,
+            "risk": 0.0676
+          },
+          {
+            "threshold": 0.85,
+            "coverage": 0.6048,
+            "accuracy_on_covered": 0.9685,
+            "risk": 0.0315
+          },
+          {
+            "threshold": 0.9,
+            "coverage": 0.5524,
+            "accuracy_on_covered": 0.9828,
+            "risk": 0.0172
+          }
+        ]
+      },
+      "per_class_metrics": {
+        "accessories": {
+          "test_support": 18,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "dhoti_and_veshti": {
+          "test_support": 4,
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1": 0.5
+        },
+        "dresses": {
+          "test_support": 16,
+          "precision": 0.6,
+          "recall": 0.9375,
+          "f1": 0.7317
+        },
+        "dupattas_and_stoles": {
+          "test_support": 4,
+          "precision": 1.0,
+          "recall": 0.75,
+          "f1": 0.8571
+        },
+        "footwear": {
+          "test_support": 18,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "jeans": {
+          "test_support": 15,
+          "precision": 0.8235,
+          "recall": 0.9333,
+          "f1": 0.875
+        },
+        "kurta_sets": {
+          "test_support": 3,
+          "precision": 1.0,
+          "recall": 0.6667,
+          "f1": 0.8
+        },
+        "kurtas": {
+          "test_support": 22,
+          "precision": 0.7,
+          "recall": 0.6364,
+          "f1": 0.6667
+        },
+        "kurtis": {
+          "test_support": 11,
+          "precision": 0.625,
+          "recall": 0.4545,
+          "f1": 0.5263
+        },
+        "lehenga_and_bridal": {
+          "test_support": 4,
+          "precision": 0.6,
+          "recall": 0.75,
+          "f1": 0.6667
+        },
+        "mekhela_chador": {
+          "test_support": 4,
+          "precision": 0.75,
+          "recall": 0.75,
+          "f1": 0.75
+        },
+        "northeast_tribal_attire": {
+          "test_support": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "pheran_and_himalayan": {
+          "test_support": 3,
+          "precision": 0.75,
+          "recall": 1.0,
+          "f1": 0.8571
+        },
+        "regional_sarees_and_weaves": {
+          "test_support": 14,
+          "precision": 0.8,
+          "recall": 0.8571,
+          "f1": 0.8276
+        },
+        "regional_textile_swatches": {
+          "test_support": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "salwar_and_patiala": {
+          "test_support": 13,
+          "precision": 1.0,
+          "recall": 0.9231,
+          "f1": 0.96
+        },
+        "salwar_and_punjabi": {
+          "test_support": 3,
+          "precision": 0.3333,
+          "recall": 0.3333,
+          "f1": 0.3333
+        },
+        "sherwani_and_nehru_jacket": {
+          "test_support": 3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "shirts": {
+          "test_support": 18,
+          "precision": 0.9444,
+          "recall": 0.9444,
+          "f1": 0.9444
+        },
+        "trousers": {
+          "test_support": 14,
+          "precision": 0.8462,
+          "recall": 0.7857,
+          "f1": 0.8148
+        },
+        "tshirts": {
+          "test_support": 18,
+          "precision": 1.0,
+          "recall": 0.9444,
+          "f1": 0.9714
+        }
+      },
+      "temperature": 0.7,
+      "pre_calibration_ece": 0.1017
+    },
+    "4_v2_calibrated_clip_dinov2_896d": {
+      "top1_accuracy": 0.8619,
+      "macro_f1": 0.7586,
+      "indian_subset_accuracy": 0.7444,
+      "western_subset_accuracy": 0.9658,
+      "calibration": {
+        "nll": 0.466,
+        "brier_score": 0.2143,
+        "ece": 0.0485,
+        "reliability_bins": [
+          {
+            "bin": 2,
+            "count": 2,
+            "accuracy": 0.0,
+            "confidence": 0.2417
+          },
+          {
+            "bin": 3,
+            "count": 4,
+            "accuracy": 0.25,
+            "confidence": 0.3522
+          },
+          {
+            "bin": 4,
+            "count": 9,
+            "accuracy": 0.6667,
+            "confidence": 0.4533
+          },
+          {
+            "bin": 5,
+            "count": 15,
+            "accuracy": 0.7333,
+            "confidence": 0.5423
+          },
+          {
+            "bin": 6,
+            "count": 15,
+            "accuracy": 0.6,
+            "confidence": 0.6618
+          },
+          {
+            "bin": 7,
+            "count": 19,
+            "accuracy": 0.6316,
+            "confidence": 0.7508
+          },
+          {
+            "bin": 8,
+            "count": 16,
+            "accuracy": 0.9375,
+            "confidence": 0.8612
+          },
+          {
+            "bin": 9,
+            "count": 130,
+            "accuracy": 0.9769,
+            "confidence": 0.9762
+          }
+        ],
+        "selective_risk_coverage": [
+          {
+            "threshold": 0.45,
+            "coverage": 0.9476,
+            "accuracy_on_covered": 0.8844,
+            "risk": 0.1156
+          },
+          {
+            "threshold": 0.6,
+            "coverage": 0.8571,
+            "accuracy_on_covered": 0.9056,
+            "risk": 0.0944
+          },
+          {
+            "threshold": 0.75,
+            "coverage": 0.7381,
+            "accuracy_on_covered": 0.9355,
+            "risk": 0.0645
+          },
+          {
+            "threshold": 0.85,
+            "coverage": 0.6762,
+            "accuracy_on_covered": 0.9789,
+            "risk": 0.0211
+          },
+          {
+            "threshold": 0.9,
+            "coverage": 0.619,
+            "accuracy_on_covered": 0.9769,
+            "risk": 0.0231
+          }
+        ]
+      },
+      "per_class_metrics": {
+        "accessories": {
+          "test_support": 18,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "dhoti_and_veshti": {
+          "test_support": 4,
+          "precision": 0.6667,
+          "recall": 0.5,
+          "f1": 0.5714
+        },
+        "dresses": {
+          "test_support": 16,
+          "precision": 0.6957,
+          "recall": 1.0,
+          "f1": 0.8205
+        },
+        "dupattas_and_stoles": {
+          "test_support": 4,
+          "precision": 1.0,
+          "recall": 0.75,
+          "f1": 0.8571
+        },
+        "footwear": {
+          "test_support": 18,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "jeans": {
+          "test_support": 15,
+          "precision": 0.9333,
+          "recall": 0.9333,
+          "f1": 0.9333
+        },
+        "kurta_sets": {
+          "test_support": 3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "kurtas": {
+          "test_support": 22,
+          "precision": 0.8095,
+          "recall": 0.7727,
+          "f1": 0.7907
+        },
+        "kurtis": {
+          "test_support": 11,
+          "precision": 0.75,
+          "recall": 0.5455,
+          "f1": 0.6316
+        },
+        "lehenga_and_bridal": {
+          "test_support": 4,
+          "precision": 1.0,
+          "recall": 0.75,
+          "f1": 0.8571
+        },
+        "mekhela_chador": {
+          "test_support": 4,
+          "precision": 0.75,
+          "recall": 0.75,
+          "f1": 0.75
+        },
+        "northeast_tribal_attire": {
+          "test_support": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "pheran_and_himalayan": {
+          "test_support": 3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "regional_sarees_and_weaves": {
+          "test_support": 14,
+          "precision": 0.6316,
+          "recall": 0.8571,
+          "f1": 0.7273
+        },
+        "regional_textile_swatches": {
+          "test_support": 3,
+          "precision": 0.3333,
+          "recall": 0.3333,
+          "f1": 0.3333
+        },
+        "salwar_and_patiala": {
+          "test_support": 13,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "salwar_and_punjabi": {
+          "test_support": 3,
+          "precision": 0.25,
+          "recall": 0.3333,
+          "f1": 0.2857
+        },
+        "sherwani_and_nehru_jacket": {
+          "test_support": 3,
+          "precision": 1.0,
+          "recall": 0.3333,
+          "f1": 0.5
+        },
+        "shirts": {
+          "test_support": 18,
+          "precision": 1.0,
+          "recall": 0.9444,
+          "f1": 0.9714
+        },
+        "trousers": {
+          "test_support": 14,
+          "precision": 0.9286,
+          "recall": 0.9286,
+          "f1": 0.9286
+        },
+        "tshirts": {
+          "test_support": 18,
+          "precision": 1.0,
+          "recall": 0.9444,
+          "f1": 0.9714
+        }
+      },
+      "temperature": 0.775,
+      "pre_calibration_ece": 0.0971,
+      "feature_dim": 896
+    },
+    "5_v2_component_assisted_hierarchical": {
+      "top1_accuracy": 0.8619,
+      "macro_f1": 0.7586,
+      "indian_subset_accuracy": 0.7444,
+      "western_subset_accuracy": 0.9658,
+      "calibration": {
+        "nll": 0.4665,
+        "brier_score": 0.2144,
+        "ece": 0.0497,
+        "reliability_bins": [
+          {
+            "bin": 2,
+            "count": 2,
+            "accuracy": 0.0,
+            "confidence": 0.2417
+          },
+          {
+            "bin": 3,
+            "count": 4,
+            "accuracy": 0.25,
+            "confidence": 0.3522
+          },
+          {
+            "bin": 4,
+            "count": 9,
+            "accuracy": 0.6667,
+            "confidence": 0.4531
+          },
+          {
+            "bin": 5,
+            "count": 15,
+            "accuracy": 0.7333,
+            "confidence": 0.5417
+          },
+          {
+            "bin": 6,
+            "count": 15,
+            "accuracy": 0.6,
+            "confidence": 0.6612
+          },
+          {
+            "bin": 7,
+            "count": 19,
+            "accuracy": 0.6316,
+            "confidence": 0.7499
+          },
+          {
+            "bin": 8,
+            "count": 18,
+            "accuracy": 0.9444,
+            "confidence": 0.8629
+          },
+          {
+            "bin": 9,
+            "count": 128,
+            "accuracy": 0.9766,
+            "confidence": 0.9775
+          }
+        ],
+        "selective_risk_coverage": [
+          {
+            "threshold": 0.45,
+            "coverage": 0.9476,
+            "accuracy_on_covered": 0.8844,
+            "risk": 0.1156
+          },
+          {
+            "threshold": 0.6,
+            "coverage": 0.8571,
+            "accuracy_on_covered": 0.9056,
+            "risk": 0.0944
+          },
+          {
+            "threshold": 0.75,
+            "coverage": 0.7381,
+            "accuracy_on_covered": 0.9355,
+            "risk": 0.0645
+          },
+          {
+            "threshold": 0.85,
+            "coverage": 0.6762,
+            "accuracy_on_covered": 0.9789,
+            "risk": 0.0211
+          },
+          {
+            "threshold": 0.9,
+            "coverage": 0.6095,
+            "accuracy_on_covered": 0.9766,
+            "risk": 0.0234
+          }
+        ]
+      },
+      "per_class_metrics": {
+        "accessories": {
+          "test_support": 18,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "dhoti_and_veshti": {
+          "test_support": 4,
+          "precision": 0.6667,
+          "recall": 0.5,
+          "f1": 0.5714
+        },
+        "dresses": {
+          "test_support": 16,
+          "precision": 0.6957,
+          "recall": 1.0,
+          "f1": 0.8205
+        },
+        "dupattas_and_stoles": {
+          "test_support": 4,
+          "precision": 1.0,
+          "recall": 0.75,
+          "f1": 0.8571
+        },
+        "footwear": {
+          "test_support": 18,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "jeans": {
+          "test_support": 15,
+          "precision": 0.9333,
+          "recall": 0.9333,
+          "f1": 0.9333
+        },
+        "kurta_sets": {
+          "test_support": 3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "kurtas": {
+          "test_support": 22,
+          "precision": 0.8095,
+          "recall": 0.7727,
+          "f1": 0.7907
+        },
+        "kurtis": {
+          "test_support": 11,
+          "precision": 0.75,
+          "recall": 0.5455,
+          "f1": 0.6316
+        },
+        "lehenga_and_bridal": {
+          "test_support": 4,
+          "precision": 1.0,
+          "recall": 0.75,
+          "f1": 0.8571
+        },
+        "mekhela_chador": {
+          "test_support": 4,
+          "precision": 0.75,
+          "recall": 0.75,
+          "f1": 0.75
+        },
+        "northeast_tribal_attire": {
+          "test_support": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "pheran_and_himalayan": {
+          "test_support": 3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "regional_sarees_and_weaves": {
+          "test_support": 14,
+          "precision": 0.6316,
+          "recall": 0.8571,
+          "f1": 0.7273
+        },
+        "regional_textile_swatches": {
+          "test_support": 3,
+          "precision": 0.3333,
+          "recall": 0.3333,
+          "f1": 0.3333
+        },
+        "salwar_and_patiala": {
+          "test_support": 13,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "salwar_and_punjabi": {
+          "test_support": 3,
+          "precision": 0.25,
+          "recall": 0.3333,
+          "f1": 0.2857
+        },
+        "sherwani_and_nehru_jacket": {
+          "test_support": 3,
+          "precision": 1.0,
+          "recall": 0.3333,
+          "f1": 0.5
+        },
+        "shirts": {
+          "test_support": 18,
+          "precision": 1.0,
+          "recall": 0.9444,
+          "f1": 0.9714
+        },
+        "trousers": {
+          "test_support": 14,
+          "precision": 0.9286,
+          "recall": 0.9286,
+          "f1": 0.9286
+        },
+        "tshirts": {
+          "test_support": 18,
+          "precision": 1.0,
+          "recall": 0.9444,
+          "f1": 0.9714
+        }
+      }
+    }
+  },
+  "kurta_kurti_kurta_set_priority_metrics": {
+    "kurtas": {
+      "test_support": 22,
+      "precision": 0.8095,
+      "recall": 0.7727,
+      "f1": 0.7907
+    },
+    "kurtis": {
+      "test_support": 11,
+      "precision": 0.75,
+      "recall": 0.5455,
+      "f1": 0.6316
+    },
+    "kurta_sets": {
+      "test_support": 3,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "salwar_and_patiala": {
+      "test_support": 13,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    }
+  },
+  "component_detection_summary": {
+    "mean_observed_components_per_test_image": 5.47,
+    "zero_fabrication_verified": true
+  },
+  "retrieval_quality": {
+    "train_gallery_size": 878,
+    "test_queries_evaluated": 60,
+    "mean_precision_at_3": 0.8611,
+    "owner_isolation_enforced": true
+  },
+  "multiview_evaluation": {
+    "dual_view_fidelity_tier": "multi_view_validated",
+    "dual_view_posterior_status": "OBSERVED",
+    "crop_duplicate_rejected_count": 1,
+    "crop_duplicate_independent_views": 1
+  },
+  "checkpoint_provenance": {
+    "path": "/Users/anujsandhu/Projects/yorvyn/models/checkpoints/indian_western_v2_calibrated.pt",
+    "sha256": "243e455323d1977fce37b99334c1f9aa9a31bcc6d8083d1bf0eed9c00151b7cb",
+    "commercial_training_permitted": false
+  },
+  "training_history_tail": [
+    {
+      "epoch": 27.0,
+      "train_loss": 0.4694,
+      "val_loss": 0.5378,
+      "val_acc": 0.8446
+    },
+    {
+      "epoch": 28.0,
+      "train_loss": 0.4684,
+      "val_loss": 0.5371,
+      "val_acc": 0.8446
+    },
+    {
+      "epoch": 29.0,
+      "train_loss": 0.4606,
+      "val_loss": 0.5369,
+      "val_acc": 0.8394
+    },
+    {
+      "epoch": 30.0,
+      "train_loss": 0.4556,
+      "val_loss": 0.537,
+      "val_acc": 0.8446
+    }
+  ]
+}

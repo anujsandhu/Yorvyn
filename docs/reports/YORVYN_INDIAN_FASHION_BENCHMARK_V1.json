@@ -1,0 +1,340 @@
+{
+  "benchmark_id": "YORVYN_INDIAN_FASHION_BENCHMARK_V1",
+  "generated_at": "2026-11-29T19:12:52.232390+00:00",
+  "dataset_curation_summary": {
+    "schema_version": "18.0.0",
+    "generated_at": "2026-11-29T19:12:21.314088+00:00",
+    "curation_stats": {
+      "parquet_sources": [
+        "/Users/anujsandhu/.cache/huggingface/hub/datasets--ashraq--fashion-product-images-small/snapshots/3859c76db2f6f3d3b9a3863345e3ccdbff75879d/data/train-00000-of-00002-6cff4c59f91661c3.parquet"
+      ],
+      "total_scanned": 2160,
+      "quality_rejected": 0,
+      "exact_duplicates_removed": 11,
+      "near_duplicates_removed": 965,
+      "conflicting_labels_flagged": 117
+    },
+    "total_curated_samples": 1184,
+    "split_counts": {
+      "train": 825,
+      "val": 175,
+      "test": 184
+    },
+    "split_sha256_leakage_count": 0,
+    "class_distribution": {
+      "accessories": 120,
+      "dresses": 120,
+      "dupattas_and_stoles": 29,
+      "footwear": 120,
+      "jeans": 120,
+      "kurta_sets": 15,
+      "kurtas": 120,
+      "kurtis": 90,
+      "nehru_jackets": 3,
+      "salwar_and_patiala": 35,
+      "sarees": 68,
+      "shirts": 120,
+      "trousers": 104,
+      "tshirts": 120
+    },
+    "max_min_imbalance_ratio": 40.0,
+    "regional_coverage_gaps": {
+      "real_local_images_present": [
+        "kurtas",
+        "kurtis",
+        "sarees",
+        "salwar_and_patiala",
+        "kurta_sets",
+        "dupattas_and_stoles",
+        "nehru_jackets (4 in raw)"
+      ],
+      "insufficient_or_zero_real_images": [
+        "northeast_indian (Mekhela Chador, Phanek, Innaphi, Rignai, Jainsem, Puan, Dakmanda, Bakhu): 0",
+        "himalayan_and_north (Pheran, Goncha, Kullu Pattu, Kinnauri, Pashmina): 0",
+        "mens_draped_unstitched (Dhoti, Veshti, Mundu, Lungi, Pancha): 0",
+        "lehenga_and_bridal (Lehenga Choli): 1 in raw (< min threshold)",
+        "western_and_central_regional_weaves (Patola, Nauvari, Ajrakh, Kutchi): 0 labeled",
+        "indian_modern_and_fusion (Fusion Saree Gown, Dhoti Pants, Cape Kurta): 0 labeled"
+      ]
+    },
+    "licensing_audit": {
+      "ashraq/fashion-product-images-small": {
+        "commercial_training_permitted": false,
+        "usage_scope": "Reproducible academic/internal evaluation and prototype CLIP probe benchmarking only; excluded from commercial weight distribution."
+      },
+      "Yorvyn-Phase-13.9-Wikimedia": {
+        "commercial_training_permitted": true,
+        "usage_scope": "Permissive CC BY / CC BY-SA / Public Domain reference photos."
+      }
+    }
+  },
+  "photographic_clip_probe_evaluation": {
+    "trained": true,
+    "checkpoint_path": "/Users/anujsandhu/Projects/yorvyn/models/checkpoints/indian_western_clip_probe_v1.pt",
+    "eligible_classes": [
+      "accessories",
+      "dresses",
+      "dupattas_and_stoles",
+      "footwear",
+      "jeans",
+      "kurta_sets",
+      "kurtas",
+      "kurtis",
+      "salwar_and_patiala",
+      "sarees",
+      "shirts",
+      "trousers",
+      "tshirts"
+    ],
+    "train_samples": 823,
+    "val_samples": 175,
+    "test_samples": 183,
+    "zero_shot_clip_test_accuracy": 0.4918,
+    "trained_probe_test_accuracy": 0.8689,
+    "macro_f1": 0.8405,
+    "ece": 0.1438,
+    "indian_subset_accuracy": 0.6897,
+    "western_subset_accuracy": 0.952,
+    "per_class_metrics": {
+      "accessories": {
+        "train_support": 84,
+        "test_support": 18,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "dresses": {
+        "train_support": 84,
+        "test_support": 18,
+        "precision": 1.0,
+        "recall": 0.8333,
+        "f1": 0.9091
+      },
+      "dupattas_and_stoles": {
+        "train_support": 20,
+        "test_support": 5,
+        "precision": 0.5714,
+        "recall": 0.8,
+        "f1": 0.6667
+      },
+      "footwear": {
+        "train_support": 84,
+        "test_support": 18,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "jeans": {
+        "train_support": 84,
+        "test_support": 18,
+        "precision": 0.9412,
+        "recall": 0.8889,
+        "f1": 0.9143
+      },
+      "kurta_sets": {
+        "train_support": 10,
+        "test_support": 3,
+        "precision": 0.5,
+        "recall": 0.6667,
+        "f1": 0.5714
+      },
+      "kurtas": {
+        "train_support": 84,
+        "test_support": 18,
+        "precision": 0.5,
+        "recall": 0.5556,
+        "f1": 0.5263
+      },
+      "kurtis": {
+        "train_support": 62,
+        "test_support": 15,
+        "precision": 0.6667,
+        "recall": 0.5333,
+        "f1": 0.5926
+      },
+      "salwar_and_patiala": {
+        "train_support": 24,
+        "test_support": 6,
+        "precision": 0.8571,
+        "recall": 1.0,
+        "f1": 0.9231
+      },
+      "sarees": {
+        "train_support": 47,
+        "test_support": 11,
+        "precision": 0.9091,
+        "recall": 0.9091,
+        "f1": 0.9091
+      },
+      "shirts": {
+        "train_support": 84,
+        "test_support": 18,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "trousers": {
+        "train_support": 72,
+        "test_support": 17,
+        "precision": 0.8889,
+        "recall": 0.9412,
+        "f1": 0.9143
+      },
+      "tshirts": {
+        "train_support": 84,
+        "test_support": 18,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    "training_history_tail": [
+      {
+        "epoch": 16.0,
+        "train_loss": 0.4798,
+        "val_loss": 0.4747,
+        "val_acc": 0.8743
+      },
+      {
+        "epoch": 17.0,
+        "train_loss": 0.4394,
+        "val_loss": 0.4484,
+        "val_acc": 0.8857
+      },
+      {
+        "epoch": 18.0,
+        "train_loss": 0.4124,
+        "val_loss": 0.4244,
+        "val_acc": 0.8971
+      }
+    ]
+  },
+  "multiregional_structural_and_3d_evaluation": {
+    "sarees_and_draped": {
+      "subcategory": "kanjivaram_saree",
+      "predicted_macro_family": "sarees_and_draped",
+      "predicted_subcategory": "kanjivaram_saree",
+      "is_laboratory_fiber_claim": false,
+      "construction_class": "unstitched",
+      "target_3d_archetype": "draped_saree",
+      "3d_panels": 5,
+      "3d_vertices": 484,
+      "is_manifold": true,
+      "penetration_count": 0,
+      "normal_inversion_count": 0,
+      "photographic_training_status": "REAL_IMAGES_TRAINED_AND_EVALUATED"
+    },
+    "salwar_and_punjabi": {
+      "subcategory": "patiala_suit",
+      "predicted_macro_family": "salwar_and_punjabi",
+      "predicted_subcategory": "patiala_suit",
+      "is_laboratory_fiber_claim": false,
+      "construction_class": "layered",
+      "target_3d_archetype": "salwar_suit",
+      "3d_panels": 7,
+      "3d_vertices": 652,
+      "is_manifold": true,
+      "penetration_count": 0,
+      "normal_inversion_count": 0,
+      "photographic_training_status": "REAL_IMAGES_TRAINED_AND_EVALUATED"
+    },
+    "lehenga_and_bridal": {
+      "subcategory": "chaniya_choli",
+      "predicted_macro_family": "lehenga_and_bridal",
+      "predicted_subcategory": "chaniya_choli",
+      "is_laboratory_fiber_claim": false,
+      "construction_class": "layered",
+      "target_3d_archetype": "lehenga_flared",
+      "3d_panels": 5,
+      "3d_vertices": 480,
+      "is_manifold": true,
+      "penetration_count": 0,
+      "normal_inversion_count": 0,
+      "photographic_training_status": "TAXONOMY_TEXT_MULTIMODAL_AND_3D_ONLY_NO_REAL_TRAIN_CORPUS"
+    },
+    "mens_ethnic_and_draped": {
+      "subcategory": "dhoti",
+      "predicted_macro_family": "mens_ethnic_and_draped",
+      "predicted_subcategory": "dhoti",
+      "is_laboratory_fiber_claim": false,
+      "construction_class": "unstitched",
+      "target_3d_archetype": "draped_dhoti",
+      "3d_panels": 3,
+      "3d_vertices": 236,
+      "is_manifold": true,
+      "penetration_count": 0,
+      "normal_inversion_count": 0,
+      "photographic_training_status": "TAXONOMY_TEXT_MULTIMODAL_AND_3D_ONLY_NO_REAL_TRAIN_CORPUS"
+    },
+    "northeast_indian": {
+      "subcategory": "assamese_mekhela_chador",
+      "predicted_macro_family": "northeast_indian",
+      "predicted_subcategory": "assamese_mekhela_chador",
+      "is_laboratory_fiber_claim": false,
+      "construction_class": "draped",
+      "target_3d_archetype": "mekhela_chador",
+      "3d_panels": 5,
+      "3d_vertices": 484,
+      "is_manifold": true,
+      "penetration_count": 0,
+      "normal_inversion_count": 0,
+      "photographic_training_status": "TAXONOMY_TEXT_MULTIMODAL_AND_3D_ONLY_NO_REAL_TRAIN_CORPUS"
+    },
+    "himalayan_and_north": {
+      "subcategory": "kashmiri_pheran",
+      "predicted_macro_family": "himalayan_and_north",
+      "predicted_subcategory": "kashmiri_pheran",
+      "is_laboratory_fiber_claim": false,
+      "construction_class": "stitched",
+      "target_3d_archetype": "pheran_robe",
+      "3d_panels": 3,
+      "3d_vertices": 396,
+      "is_manifold": true,
+      "penetration_count": 0,
+      "normal_inversion_count": 0,
+      "photographic_training_status": "TAXONOMY_TEXT_MULTIMODAL_AND_3D_ONLY_NO_REAL_TRAIN_CORPUS"
+    },
+    "western_and_central": {
+      "subcategory": "bandhani_garment",
+      "predicted_macro_family": "western_and_central",
+      "predicted_subcategory": "bandhani_garment",
+      "is_laboratory_fiber_claim": false,
+      "construction_class": "layered",
+      "target_3d_archetype": "lehenga_flared",
+      "3d_panels": 5,
+      "3d_vertices": 480,
+      "is_manifold": true,
+      "penetration_count": 0,
+      "normal_inversion_count": 0,
+      "photographic_training_status": "TAXONOMY_TEXT_MULTIMODAL_AND_3D_ONLY_NO_REAL_TRAIN_CORPUS"
+    },
+    "eastern_and_southern": {
+      "subcategory": "veshti",
+      "predicted_macro_family": "mens_ethnic_and_draped",
+      "predicted_subcategory": "veshti",
+      "is_laboratory_fiber_claim": false,
+      "construction_class": "unstitched",
+      "target_3d_archetype": "draped_veshti",
+      "3d_panels": 1,
+      "3d_vertices": 140,
+      "is_manifold": true,
+      "penetration_count": 0,
+      "normal_inversion_count": 0,
+      "photographic_training_status": "TAXONOMY_TEXT_MULTIMODAL_AND_3D_ONLY_NO_REAL_TRAIN_CORPUS"
+    },
+    "indian_modern_and_fusion": {
+      "subcategory": "fusion_saree_gown",
+      "predicted_macro_family": "indian_modern_and_fusion",
+      "predicted_subcategory": "fusion_saree_gown",
+      "is_laboratory_fiber_claim": false,
+      "construction_class": "draped",
+      "target_3d_archetype": "draped_saree",
+      "3d_panels": 5,
+      "3d_vertices": 484,
+      "is_manifold": true,
+      "penetration_count": 0,
+      "normal_inversion_count": 0,
+      "photographic_training_status": "TAXONOMY_TEXT_MULTIMODAL_AND_3D_ONLY_NO_REAL_TRAIN_CORPUS"
+    }
+  }
+}

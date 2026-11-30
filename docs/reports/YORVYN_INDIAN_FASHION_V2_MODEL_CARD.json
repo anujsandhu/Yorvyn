@@ -1,0 +1,118 @@
+{
+  "model_id": "indian_western_v2_calibrated",
+  "architecture": "Frozen CLIP ViT-B/32 (512-d) + Frozen DINOv2-Small (384-d) -> Calibrated 2-Layer MLP Probe",
+  "sha256": "243e455323d1977fce37b99334c1f9aa9a31bcc6d8083d1bf0eed9c00151b7cb",
+  "classes": [
+    "accessories",
+    "dhoti_and_veshti",
+    "dresses",
+    "dupattas_and_stoles",
+    "footwear",
+    "jeans",
+    "kurta_sets",
+    "kurtas",
+    "kurtis",
+    "lehenga_and_bridal",
+    "mekhela_chador",
+    "northeast_tribal_attire",
+    "pheran_and_himalayan",
+    "regional_sarees_and_weaves",
+    "regional_textile_swatches",
+    "salwar_and_patiala",
+    "salwar_and_punjabi",
+    "sherwani_and_nehru_jacket",
+    "shirts",
+    "trousers",
+    "tshirts"
+  ],
+  "calibration": {
+    "nll": 0.466,
+    "brier_score": 0.2143,
+    "ece": 0.0485,
+    "reliability_bins": [
+      {
+        "bin": 2,
+        "count": 2,
+        "accuracy": 0.0,
+        "confidence": 0.2417
+      },
+      {
+        "bin": 3,
+        "count": 4,
+        "accuracy": 0.25,
+        "confidence": 0.3522
+      },
+      {
+        "bin": 4,
+        "count": 9,
+        "accuracy": 0.6667,
+        "confidence": 0.4533
+      },
+      {
+        "bin": 5,
+        "count": 15,
+        "accuracy": 0.7333,
+        "confidence": 0.5423
+      },
+      {
+        "bin": 6,
+        "count": 15,
+        "accuracy": 0.6,
+        "confidence": 0.6618
+      },
+      {
+        "bin": 7,
+        "count": 19,
+        "accuracy": 0.6316,
+        "confidence": 0.7508
+      },
+      {
+        "bin": 8,
+        "count": 16,
+        "accuracy": 0.9375,
+        "confidence": 0.8612
+      },
+      {
+        "bin": 9,
+        "count": 130,
+        "accuracy": 0.9769,
+        "confidence": 0.9762
+      }
+    ],
+    "selective_risk_coverage": [
+      {
+        "threshold": 0.45,
+        "coverage": 0.9476,
+        "accuracy_on_covered": 0.8844,
+        "risk": 0.1156
+      },
+      {
+        "threshold": 0.6,
+        "coverage": 0.8571,
+        "accuracy_on_covered": 0.9056,
+        "risk": 0.0944
+      },
+      {
+        "threshold": 0.75,
+        "coverage": 0.7381,
+        "accuracy_on_covered": 0.9355,
+        "risk": 0.0645
+      },
+      {
+        "threshold": 0.85,
+        "coverage": 0.6762,
+        "accuracy_on_covered": 0.9789,
+        "risk": 0.0211
+      },
+      {
+        "threshold": 0.9,
+        "coverage": 0.619,
+        "accuracy_on_covered": 0.9769,
+        "risk": 0.0231
+      }
+    ]
+  },
+  "commercial_training_permitted": false,
+  "license_disclosure": "Combined evaluation checkpoint (Wikimedia CC permissive + Ashraq non-commercial research). Not licensed for commercial weight distribution.",
+  "generated_at": "2026-11-30T03:59:48.502418+00:00"
+}
